@@ -1,0 +1,15 @@
+{
+  "name": "rsa-mike-ad-templates",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "bun scripts/vendor.ts",
+    "render": "bun scripts/render.ts",
+    "check": "bun scripts/render.ts --check-only",
+    "plan": "bun scripts/render.ts --plan"
+  },
+  "dependencies": {
+    "gsap": "3.14.2",
+    "hyperframes": "0.8.203"
+  }
+}

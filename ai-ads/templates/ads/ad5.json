@@ -1,0 +1,345 @@
+{
+  "slug": "ad5-final",
+  "title": "Mike Ad 5 · James (brown top 1 remake) · Kling avatar",
+  "standIn": null,
+  "hook": "A",
+  "hooks": {
+    "A": {
+      "spoken": "If you can sell over the phone, follow up with leads, or handle objections, you already have the skills online companies will pay for.",
+      "pill": null,
+      "title": null
+    }
+  },
+  "body": [
+    "Most salespeople never realise their skills work remotely, so they stay stuck in an office on a capped salary.",
+    "My student James used to be a cold caller, until I trained him and placed him. Here's how he describes the calls now.",
+    "And in his second month after placement, he made six thousand seven hundred dollars.",
+    "You already know how to sell. You don't need another course, you just need to get in front of the right companies.",
+    "So if you're coachable, I'll place you with companies I already work with, and if a role doesn't work out, I'll put you in the next one.",
+    "Click the link below to get trained and placed in a remote sales job in the next forty-five days."
+  ],
+  "voice": {
+    "audio": "~/.rsa/ad-renders/ad5-fix1-kling/voice.wav",
+    "words": "~/.rsa/ad-renders/ad5-fix1-kling/voice-words.json"
+  },
+  "music": {
+    "path": "~/.rsa/ad-renders/music-test/r-pulse2-0.mp3",
+    "underVoice": 18,
+    "fadeOut": 1.5
+  },
+  "sfx": false,
+  "clips": {
+    "mike": {
+      "path": "~/.rsa/ad-renders/ad5-fix1-kling/ad5-fix1-1080-grain.mp4",
+      "sync": true
+    }
+  },
+  "shots": [
+    {
+      "at": 0,
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.06,
+      "focusY": 45
+    },
+    {
+      "at": "stay stuck in+0.12",
+      "clip": "mike",
+      "zoom": 1.12,
+      "zoomTo": 1.07,
+      "focusY": 45
+    },
+    {
+      "at": "now.$+2.45",
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.05,
+      "focusY": 45
+    },
+    {
+      "at": "So if you're-0.05",
+      "clip": "mike",
+      "zoom": 1.16,
+      "zoomTo": 1.11,
+      "focusY": 45
+    },
+    {
+      "at": "trained and placed",
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.05,
+      "focusY": 45
+    }
+  ],
+  "captions": {
+    "maxWords": 3,
+    "maxChars": 18,
+    "emphasis": [
+      "45"
+    ],
+    "replace": [
+      [
+        "nine-to-five",
+        "9-to-5"
+      ],
+      [
+        "cap salary",
+        "capped salary"
+      ],
+      [
+        "second month",
+        "2nd month"
+      ],
+      [
+        "realize",
+        "realise"
+      ]
+    ]
+  },
+  "overlays": [
+    {
+      "type": "title",
+      "from": 0,
+      "to": "you already have-0.04",
+      "kicker": "if you can",
+      "lines": [
+        "sell over the phone",
+        "follow up",
+        "handle objections"
+      ],
+      "linesAt": [
+        0,
+        0,
+        0
+      ],
+      "size": 104
+    },
+    {
+      "type": "title",
+      "from": "you already have",
+      "to": "Most-0.06",
+      "kicker": "you already have the",
+      "main": "skills",
+      "mainAt": "skills",
+      "tail": "online companies *will pay for*",
+      "tailAt": "skills"
+    },
+    {
+      "type": "title",
+      "from": "Most",
+      "to": "so they-0.06",
+      "kicker": "most never realise their skills",
+      "main": "work remotely",
+      "mainAt": "work remotely"
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "so they-0.06",
+      "to": "My student-0.05",
+      "top": 520,
+      "items": [
+        {
+          "t": "window",
+          "title": "Your sales job",
+          "rows": [
+            {
+              "k": "Where you work",
+              "v": "The office",
+              "at": "office"
+            },
+            {
+              "k": "Salary",
+              "v": "Capped",
+              "at": "cap"
+            }
+          ],
+          "stamp": "STUCK",
+          "stampAt": "stuck"
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "from": "My student",
+      "to": "until I-0.06",
+      "kicker": "my student James used to be a",
+      "main": "cold caller",
+      "mainAt": "cold caller"
+    },
+    {
+      "type": "title",
+      "from": "until I",
+      "to": "Here's-0.06",
+      "kicker": "until I trained him",
+      "main": "& placed him",
+      "mainAt": "placed him",
+      "color": "green"
+    },
+    {
+      "type": "label",
+      "from": "Here's",
+      "to": "now.$-0.3",
+      "text": "In his own words",
+      "tilt": -2
+    },
+    {
+      "type": "insert",
+      "at": "now.$-0.3",
+      "duration": 2.75,
+      "src": "~/.rsa/ad-media/proof/james-insert.mp4",
+      "in": 0,
+      "audio": true,
+      "volume": 1,
+      "pushVo": true,
+      "words": "~/.rsa/ad-media/proof/james-insert-words.json"
+    },
+    {
+      "type": "label",
+      "pos": "low",
+      "from": "now.$-0.22",
+      "to": "now.$+2.4",
+      "text": "James · ex cold caller",
+      "tilt": 0
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "now.$+2.45",
+      "to": "You already#2-0.06",
+      "top": 520,
+      "items": [
+        {
+          "t": "label",
+          "text": "James",
+          "color": "grey",
+          "size": 46
+        },
+        {
+          "t": "serif",
+          "text": "in his",
+          "size": 90
+        },
+        {
+          "t": "big",
+          "text": "2nd month",
+          "at": "second month",
+          "size": 145
+        },
+        {
+          "t": "serif",
+          "text": "after placement",
+          "at": "after placement",
+          "size": 90,
+          "color": "grey"
+        },
+        {
+          "t": "big",
+          "text": "$6,700",
+          "at": "$6,700|six thousand",
+          "size": 270,
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "from": "You already#2",
+      "to": "You don't-0.06",
+      "kicker": "you already know",
+      "main": "how to sell",
+      "mainAt": "already know|already"
+    },
+    {
+      "type": "title",
+      "from": "You don't",
+      "to": "you just need-0.06",
+      "kicker": "you don't need",
+      "main": "another course",
+      "mainAt": "another course",
+      "strikeAt": "course+0.3"
+    },
+    {
+      "type": "title",
+      "from": "you just need",
+      "to": "So if you're-0.06",
+      "kicker": "get in front of the",
+      "main": "right companies",
+      "mainAt": "right companies"
+    },
+    {
+      "type": "title",
+      "from": "So if you're",
+      "to": "and if a role-0.06",
+      "kicker": "so if you're coachable,",
+      "main": "I'll place you",
+      "mainAt": "I'll place",
+      "color": "green",
+      "tail": "with companies I already work with",
+      "tailAt": "I'll place"
+    },
+    {
+      "type": "label",
+      "from": "and if a role",
+      "to": "Click the link-0.06",
+      "text": "Role doesn't work out?",
+      "sub": "I'll put you in the *next one*",
+      "subAt": "work out",
+      "tilt": -2
+    },
+    {
+      "type": "cta",
+      "from": "Click the link",
+      "to": "end+1.0",
+      "text": "Click below",
+      "sub": "Get trained and placed in the next *45 days*",
+      "subAt": "job-0.04"
+    },
+    {
+      "type": "screen",
+      "theme": "dark",
+      "from": "get trained-0.04",
+      "to": "job-0.04",
+      "top": 560,
+      "items": [
+        {
+          "t": "brand",
+          "text": "Remote Sales Academy",
+          "size": 46
+        },
+        {
+          "t": "big",
+          "text": "For salespeople",
+          "color": "white",
+          "size": 84
+        },
+        {
+          "t": "pill",
+          "text": "Get trained",
+          "style": "red",
+          "at": "trained",
+          "size": 60
+        },
+        {
+          "t": "pill",
+          "text": "Get placed",
+          "style": "white",
+          "at": "placed",
+          "size": 60
+        }
+      ]
+    }
+  ],
+  "endCard": null,
+  "tail": 0.2,
+  "formats": [
+    "9x16",
+    "4x5"
+  ],
+  "audioFx": {
+    "highpass": 80,
+    "roomTone": -41,
+    "lufs": -15
+  },
+  "speed": 1.04348
+}

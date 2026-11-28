@@ -1,0 +1,137 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+:root{color-scheme:light dark}
+body{margin:0;font-family:var(--font-sans);color:var(--foreground);font-size:14px;line-height:1.7}
+.wrap{display:flex;flex-direction:column;gap:44px;padding:4px 2px 12px}
+.answer{font-size:17px;font-weight:600;margin:0}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--border);vertical-align:middle}
+th{font-weight:500;color:var(--muted-foreground);font-size:12px}
+td.num{font-family:var(--font-mono);font-size:12px;white-space:nowrap}
+.arrow{color:var(--muted-foreground);padding:0 2px}
+.up{color:var(--foreground);font-weight:600}
+.pill{font-size:12px;font-weight:600}
+.pass{color:var(--success)}
+.fail{color:var(--destructive)}
+.muted,.sub{color:var(--muted-foreground);font-size:12.5px}
+.sub{margin-top:-28px}
+details{border:none;border-top:1px solid var(--border);padding:16px 0 0;margin-top:4px}
+details>summary{cursor:pointer;font-size:13px;color:var(--muted-foreground)}
+details[open]>summary{margin-bottom:16px}
+.sub details{margin-top:16px}
+.card{border-top:1px solid var(--border);padding:36px 0 0;display:flex;flex-direction:column;gap:20px}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px}
+.head h3{margin:0;font-size:16px;font-weight:600}
+.tag{font-size:12.5px;color:var(--muted-foreground)}
+.script{max-width:60ch}
+.script p{margin:0 0 16px}
+.copy{font-size:13px;max-width:60ch}
+.copy p{margin:0 0 12px}
+.script p:last-child,.copy p:last-child{margin-bottom:0}
+.label{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted-foreground);margin:20px 0 10px}
+del{color:var(--muted-foreground);text-decoration:line-through}
+ins{color:var(--success);text-decoration:none}
+del+ins{margin-left:6px}
+.clip{color:var(--muted-foreground);font-style:italic}
+.prod{font-size:12.5px;color:var(--muted-foreground);margin-top:20px}
+.prod b{color:var(--foreground);font-weight:600}
+ul.open{margin:0;padding-left:18px;font-size:13.5px;max-width:64ch}
+ul.open li{margin-bottom:12px}
+.legend{margin-top:-20px;display:flex;gap:24px;flex-wrap:wrap;font-size:12.5px;color:var(--muted-foreground)}
+ul.todo{list-style:none;margin:0;padding:0;font-size:13.5px;max-width:64ch}
+ul.todo li{margin-bottom:12px;padding-left:26px;position:relative}
+ul.todo li::before{content:"";position:absolute;left:0;top:5px;width:12px;height:12px;border:1.5px solid var(--muted-foreground);border-radius:3px}
+</style></head><body><div class="wrap">
+
+<p class="answer">All 5 pass. Sultana and the new time-off ad were fixed and passed the re-check.</p>
+
+<table><thead><tr><th>Ad</th><th>Hook</th><th>Opus</th><th>Codex</th><th>Result</th><th>Note</th></tr></thead><tbody>
+<tr><td>Ad 1 · 5 reasons</td><td>A</td><td class="num"><span class="up">8.7</span></td><td class="num"><span class="up">8.9</span></td><td><span class="pill pass">PASS</span></td><td class="muted">Unchanged, rendered</td></tr>
+<tr><td>Ad 3 · Sultana</td><td>Fixed pay</td><td class="num">7.5 <span class="arrow">→</span> <span class="up">8.4</span></td><td class="num">8.5 <span class="arrow">→</span> <span class="up">8.6</span></td><td><span class="pill pass">PASS</span></td><td class="muted">Pain-first hook, +$5,000</td></tr>
+<tr><td>Ad 4A · Jay</td><td>A</td><td class="num"><span class="up">8.1</span></td><td class="num"><span class="up">8.5</span></td><td><span class="pill pass">PASS</span></td><td class="muted">Unchanged, rendered</td></tr>
+<tr><td>Ad 4B · Time off</td><td>Day off</td><td class="num">8.3 <span class="arrow">→</span> <span class="up">8.5</span></td><td class="num">8.4 <span class="arrow">→</span> <span class="up">8.7</span></td><td><span class="pill pass">PASS</span></td><td class="muted">New: Mike + Jason</td></tr>
+<tr><td>Ad 5 · James</td><td>A</td><td class="num"><span class="up">8.5</span></td><td class="num"><span class="up">9.1</span></td><td><span class="pill pass">PASS</span></td><td class="muted">Unchanged, rendered</td></tr>
+</tbody></table>
+
+<div class="legend"><span><del>removed</del></span><span><ins>added</ins></span><span>plain = unchanged since the draft you saw</span></div>
+
+<section class="card">
+<div class="head"><h3>Ad 3 · Sultana</h3><span class="tag">fixed-pay hook</span><span class="muted">~183 words · 50 s</span></div>
+<div class="script">
+<p>If you're <del>in a nine-to-five, you don't have to quit your job to start in remote sales.</del><ins>a teacher, or anyone in a nine-to-five, the pay is fixed, no matter how many extra hours you put in.</ins></p>
+<p>My student Sultana is a full-time teacher. She was marking books until late most nights, and she knew she'd be on the same pay next year as this year.</p>
+<p><del>No overtime, no bonus, no matter how many extra hours she put in.</del></p>
+<p><ins>And</ins> <del>She</del><ins>she</ins> didn't think she could build a second income without quitting her job.</p>
+<p>So she <ins>kept teaching, and</ins> trained <ins>with me</ins> in her evenings and weekends until she was ready to take live calls, and then I placed her.</p>
+<p><ins>She picked it up fast, because teachers already know how to listen and read a room.</ins></p>
+<p>Today she's still teaching, and she's making five thousand dollars a month <del>on the side</del><ins>on top of her salary</ins>.</p>
+<p><ins>You don't have to quit your job to start.</ins></p>
+<p>So if you're coachable, I'll place you with companies I already work with, and if a role doesn't work out, I'll put you in the next one.</p>
+<p>Click the link below to get trained and placed in a remote sales job in the next forty-five days.</p>
+</div>
+<details><summary>On-screen text changes</summary>
+<div class="label">On-screen, frame 1</div><div class="copy">
+<p><del>FULL-TIME TEACHER. KEPT HER JOB. GOT PLACED.</del><ins>FULL-TIME TEACHER · KEPT HER JOB · +$5,000/MONTH</ins> + her real Zoom tile</p>
+</div>
+<div class="prod"><b>Production</b> · New voice + Kling avatar, then rebuild the edit from the new timings</div>
+</details>
+</section>
+
+<section class="card">
+<div class="head"><h3>Ad 4B · Still asking for a day off?</h3><span class="tag">new direction</span><span class="muted">~192 words · 52 s</span></div>
+<div class="script">
+<p>If you're in a sales job and you still have to ask your boss for a day off, I've been there.</p>
+<p>I once asked for my birthday off to spend it with my girlfriend, and I got told no.</p>
+<p>And my student Jason had it worse. He was an insurance broker, and when he asked for time off to go home and see family he hadn't seen in nearly twenty years, they told him no.</p>
+<p>So he trained with me, and in his best month he made six thousand seven hundred dollars in commission.</p>
+<p>He's left that job, and since then he's been to Amsterdam and Tenerife, on his own time.</p>
+<p>You already know how to sell, and in remote sales you get paid for what you close, not for the hours you sit at a desk, so your days off are yours to decide.</p>
+<p>So if you're coachable, I'll place you with companies I already work with, and if a role doesn't work out, I'll put you in the next one.</p>
+<p>Click the link below to get trained and placed in a remote sales job in the next forty-five days.</p>
+</div>
+<details><summary>On-screen text</summary>
+<div class="copy">
+<p>Frame 1: STILL ASKING YOUR BOSS FOR A DAY OFF?</p>
+<p>Card on Jason's number: $6,700 BEST MONTH</p>
+</div>
+<div class="prod"><b>Production</b> · New voice + Kling avatar + full edit. Replaces the old Jay hook-B version</div>
+</details>
+</section>
+
+<section class="card">
+<div class="head"><h3>Ads 1, 4A and 5</h3><span class="muted">passed as they are · already rendered</span></div>
+<details><summary>Small notes the reviewers left (not changed)</summary><ul class="open">
+<li><b>Ad 5:</b> Opus would soften "Most salespeople never realise…" to "Most people who sell for a living don't realise…". A minor tweak, but it means a new voice and avatar, so I've left it.</li>
+<li><b>Ad 4A:</b> Sol would re-hook it around "I won't walk away when you struggle". Not applied, because you liked 4A as it is.</li>
+</ul></details>
+</section>
+
+<section class="card"><div class="head"><h3>Next steps</h3></div><ul class="todo">
+<li><b>Javi:</b> OK the Ad 3 and 4B scripts above, or edit them</li>
+<li><b>Javi:</b> top up fal about $10 (new voice + avatar for 2 ads)</li>
+<li><b>Mike:</b> confirm 45 days (the VSL says 90-day training, then placement)</li>
+<li><b>Mike:</b> confirm Sultana's $5,000 a month is current (the old winner said $8,000)</li>
+<li><b>Mike:</b> fix the VSL lines that contradict the ads (below)</li>
+<li><b>Edit:</b> voice, Kling and edit for Ads 3 and 4B, then a Sol review of the renders</li>
+</ul></section>
+
+<details><summary>Still open with Mike</summary><ul class="open">
+<li><b>45 vs 90 days:</b> every ad says placed in forty-five days. The VSL says "90-day training, then I place you", and that Sultana "went through the 90-day training".</li>
+<li><b>VSL attacks salespeople:</b> the ads say "you already know how to sell", but the VSL calls experienced salespeople "the worst people I've ever trained" (2:43).</li>
+<li><b>Zane:</b> Ad 1 says he came from a sales job, which is what his own testimonial says. The VSL says he "never sold anything in his life".</li>
+<li><b>James:</b> the ad says his second month after placement, which matches his video. The landing page says his first month.</li>
+<li><b>Same $6,700 twice:</b> Jason (4B) and James (5) share the figure. You approved it. If both ads run in the same ad set, the same viewer may hear it twice.</li>
+<li><b>Jason's YouTube:</b> his video title says $6,600 and the description says £6,700. Worth aligning them to $6,700.</li>
+</ul></details>
+
+<details><summary>Review log</summary><ul class="open">
+<li><b>Applied (Ad 3, r1):</b> the hook opens on fixed-pay pain instead of "you don't have to quit". That also ends the overlap with 4A. Frame 1 shows +$5,000/month. The "No overtime…" fragment is folded into the hook. Her doubt is said once, and the answer comes right after.</li>
+<li><b>Applied (Ad 4B, r1):</b> Mike's story now comes first and Jason's second ("had it worse"), so it builds. "This is for you" became "I've been there". "This year" became "since". Added the line on why time becomes yours. Added Jason's $6,700 (you confirmed it's in dollars).</li>
+<li><b>Applied (r2 polish):</b> Ad 3: "the pay is fixed" instead of "your pay" (Meta's personal-attributes rule), "teachers already know how to listen and read a room" (VSL, line 23), and line 6 no longer starts with "So". Ad 4B: "so your days off are yours to decide", and "since then… on his own time".</li>
+<li><b>Rejected:</b> Sol failed Ad 4A on a length label. The 38 s comes from the real render, not an estimate, so there's nothing to fix.</li>
+<li><b>Rejected:</b> Opus asked for a first-frame call-out on Ad 1. It's already there ("if you're in a 9-5 sales job").</li>
+<li><b>Rejected:</b> Sol suggested "teacher or office worker on a fixed salary" for Ad 3's hook. Opus's smaller fix keeps the 9-5 reach you wanted.</li>
+<li><b>Rejected:</b> Sol suggested saying "freelance" in 4B. It clashes with the "job" CTA until Mike settles job vs freelance.</li>
+<li><b>Rejected:</b> both reviewers said all 5 hooks open with "If…". That's your line-one rule, which names who the ad is for.</li>
+</ul></details>
+
+</div></body></html>

@@ -1,0 +1,320 @@
+{
+  "slug": "ad4-final",
+  "title": "Mike Ad 4 · Jay (hook A) · Kling avatar",
+  "standIn": null,
+  "hook": "A",
+  "hooks": {
+    "A": {
+      "spoken": "If you're in a nine-to-five sales job, you don't have to quit it to go remote.",
+      "pill": null,
+      "title": null
+    }
+  },
+  "body": [
+    "My student Jay was in the same spot, hitting his numbers most months and watching other people get promoted.",
+    "He kept his job while he trained in the evenings, doing mock calls and working on objections, before he ever took a live call.",
+    "And at one point he was ready to give up, but I didn't give up on him, and now he's left that job for remote sales.",
+    "You already know how to sell. You don't need another course, you just need to get in front of the right companies.",
+    "So if you're coachable, I'll place you with companies I already work with, and if a role doesn't work out, I'll put you in the next one.",
+    "Click the link below to get trained and placed in a remote sales job in the next forty-five days."
+  ],
+  "voice": {
+    "audio": "~/.rsa/ad-renders/ad4-fix1-kling/voice.wav",
+    "words": "~/.rsa/ad-renders/ad4-fix1-kling/voice-words.json"
+  },
+  "music": {
+    "path": "~/.rsa/ad-renders/music-test/r-pulse2-0.mp3",
+    "underVoice": 18,
+    "fadeOut": 1.5
+  },
+  "sfx": false,
+  "clips": {
+    "mike": {
+      "path": "~/.rsa/ad-renders/ad4-fix1-kling/ad4-fix1-1080-grain.mp4",
+      "sync": true
+    }
+  },
+  "shots": [
+    {
+      "at": 0,
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.06,
+      "focusY": 45
+    },
+    {
+      "at": "Jay was in+0.05",
+      "clip": "mike",
+      "zoom": 1.12,
+      "zoomTo": 1.07,
+      "focusY": 45
+    },
+    {
+      "at": "point he was+0.13",
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.05,
+      "focusY": 45
+    },
+    {
+      "at": "So if you're-0.05",
+      "clip": "mike",
+      "zoom": 1.16,
+      "zoomTo": 1.11,
+      "focusY": 45
+    },
+    {
+      "at": "trained and placed+0.09",
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.05,
+      "focusY": 45
+    }
+  ],
+  "captions": {
+    "maxWords": 3,
+    "maxChars": 18,
+    "emphasis": [
+      "45"
+    ],
+    "replace": [
+      [
+        "nine-to-five",
+        "9-to-5"
+      ]
+    ]
+  },
+  "overlays": [
+    {
+      "type": "title",
+      "from": 0,
+      "to": "you don't-0.03",
+      "kicker": "if you're in a",
+      "main": "~9-5~ sales job",
+      "mainAt": 0
+    },
+    {
+      "type": "title",
+      "from": "you don't",
+      "to": "My student-0.06",
+      "kicker": "you don't have to",
+      "main": "quit it",
+      "mainAt": "quit it",
+      "tail": "to go remote",
+      "tailAt": "quit it"
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "My student-0.06",
+      "to": "He kept-0.05",
+      "top": 470,
+      "items": [
+        {
+          "t": "label",
+          "text": "My student Jay",
+          "color": "grey",
+          "size": 46
+        },
+        {
+          "t": "serif",
+          "text": "was in the same spot,",
+          "size": 72
+        },
+        {
+          "t": "serif",
+          "text": "hitting his numbers",
+          "at": "hitting",
+          "size": 72
+        },
+        {
+          "t": "big",
+          "text": "most months",
+          "at": "most months",
+          "size": 122
+        },
+        {
+          "t": "serif",
+          "text": "and watching",
+          "at": "watching",
+          "size": 72,
+          "color": "grey"
+        },
+        {
+          "t": "big",
+          "text": "other people",
+          "at": "other people",
+          "size": 117,
+          "color": "red"
+        },
+        {
+          "t": "label",
+          "text": "get promoted",
+          "at": "promoted",
+          "size": 54,
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "from": "He kept",
+      "to": "doing-0.06",
+      "kicker": "he kept his job while he",
+      "main": "trained",
+      "mainAt": "kept his job",
+      "tail": "in the evenings",
+      "tailAt": "trained"
+    },
+    {
+      "type": "label",
+      "from": "doing",
+      "to": "before-0.06",
+      "text": "Mock calls",
+      "tilt": -2,
+      "sub": "and objections",
+      "subAt": "and working"
+    },
+    {
+      "type": "title",
+      "from": "before",
+      "to": "And at one-0.06",
+      "kicker": "before he ever took a",
+      "main": "live call",
+      "mainAt": "live call"
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "And at one-0.06",
+      "to": "now he's-0.12",
+      "top": 500,
+      "items": [
+        {
+          "t": "serif",
+          "text": "at one point he was ready to",
+          "size": 66
+        },
+        {
+          "t": "big",
+          "text": "give up",
+          "at": "give up",
+          "size": 200,
+          "color": "red",
+          "strikeAt": "didn't give"
+        },
+        {
+          "t": "serif",
+          "text": "but",
+          "at": "but I",
+          "size": 80,
+          "color": "grey"
+        },
+        {
+          "t": "big",
+          "text": "I didn't",
+          "at": "but I",
+          "size": 150
+        },
+        {
+          "t": "big",
+          "text": "give up on him",
+          "at": "but I",
+          "size": 92,
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "from": "You don't#2",
+      "to": "you just need-0.06",
+      "kicker": "you don't need",
+      "main": "another course",
+      "mainAt": "another course",
+      "strikeAt": "course+0.3"
+    },
+    {
+      "type": "title",
+      "from": "you just need",
+      "to": "So if you're-0.06",
+      "kicker": "get in front of the",
+      "main": "right companies",
+      "mainAt": "right companies"
+    },
+    {
+      "type": "title",
+      "from": "So if you're",
+      "to": "and if a role-0.06",
+      "kicker": "so if you're coachable,",
+      "main": "I'll place you",
+      "mainAt": "I'll place",
+      "color": "green",
+      "tail": "with companies I already work with",
+      "tailAt": "I'll place"
+    },
+    {
+      "type": "label",
+      "from": "and if a role",
+      "to": "Click the link-0.06",
+      "text": "Role doesn't work out?",
+      "sub": "I'll put you in the *next one*",
+      "subAt": "work out",
+      "tilt": -2
+    },
+    {
+      "type": "cta",
+      "from": "Click the link",
+      "to": "end+1.0",
+      "text": "Click below",
+      "sub": "Get trained and placed in the next *45 days*",
+      "subAt": "job#4-0.04"
+    },
+    {
+      "type": "screen",
+      "theme": "dark",
+      "from": "get trained-0.04",
+      "to": "job#4-0.04",
+      "top": 560,
+      "items": [
+        {
+          "t": "brand",
+          "text": "Remote Sales Academy",
+          "size": 46
+        },
+        {
+          "t": "big",
+          "text": "For 9-5 salespeople",
+          "color": "white",
+          "size": 84
+        },
+        {
+          "t": "pill",
+          "text": "Get trained",
+          "style": "red",
+          "at": "trained",
+          "size": 60
+        },
+        {
+          "t": "pill",
+          "text": "Get placed",
+          "style": "white",
+          "at": "placed",
+          "size": 60
+        }
+      ]
+    }
+  ],
+  "endCard": null,
+  "tail": 0.2,
+  "formats": [
+    "9x16",
+    "4x5"
+  ],
+  "audioFx": {
+    "highpass": 80,
+    "roomTone": -41,
+    "lufs": -15
+  },
+  "speed": 1.04348
+}

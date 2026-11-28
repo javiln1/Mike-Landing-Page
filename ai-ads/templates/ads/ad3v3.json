@@ -1,0 +1,386 @@
+{
+  "slug": "ad3v3-final",
+  "title": "Mike Ad 3 v3 · Sultana (teacher, kept her job) · Kling avatar",
+  "standIn": null,
+  "hook": "A",
+  "hooks": {
+    "A": {
+      "spoken": "If you're a teacher, or anyone in a nine-to-five, the pay is fixed, no matter how many extra hours you put in.",
+      "pill": null,
+      "title": null
+    }
+  },
+  "body": [
+    "My student Sultana is a full-time teacher. She was marking books until late most nights, and she knew she'd be on the same pay next year as this year.",
+    "And she didn't think she could build a second income without quitting her job.",
+    "So she kept teaching, and trained with me in her evenings and weekends until she was ready to take live calls, and then I placed her.",
+    "She picked it up fast, because teachers already know how to listen and read a room.",
+    "Today she's still teaching, and she's making five thousand dollars a month on top of her salary.",
+    "You don't have to quit your job to start.",
+    "So if you're coachable, I'll place you with companies I already work with, and if a role doesn't work out, I'll put you in the next one.",
+    "Click the link below to get trained and placed in a remote sales job in the next forty-five days."
+  ],
+  "voice": {
+    "audio": "~/.rsa/ad-renders/ad3-fix1-kling/voice.wav",
+    "words": "~/.rsa/ad-renders/ad3-fix1-kling/voice-words.json"
+  },
+  "music": {
+    "path": "~/.rsa/ad-renders/music-test/r-pulse2-0.mp3",
+    "underVoice": 18,
+    "fadeOut": 1.5
+  },
+  "sfx": false,
+  "clips": {
+    "mike": {
+      "path": "~/.rsa/ad-renders/ad3-fix1-kling/ad3-fix1-1080-grain.mp4",
+      "sync": true
+    }
+  },
+  "shots": [
+    {
+      "at": 0,
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.06,
+      "focusY": 45
+    },
+    {
+      "at": "matter how many+0.24",
+      "clip": "mike",
+      "zoom": 1.12,
+      "zoomTo": 1.07,
+      "focusY": 45
+    },
+    {
+      "at": "second income without+0.28",
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.05,
+      "focusY": 45
+    },
+    {
+      "at": "making $5,000 a+0.16",
+      "clip": "mike",
+      "zoom": 1.08,
+      "zoomTo": 1.03,
+      "focusY": 45
+    },
+    {
+      "at": "So if you're-0.05",
+      "clip": "mike",
+      "zoom": 1.16,
+      "zoomTo": 1.11,
+      "focusY": 45
+    },
+    {
+      "at": "in a remote",
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.05,
+      "focusY": 45
+    }
+  ],
+  "captions": {
+    "maxWords": 3,
+    "maxChars": 18,
+    "emphasis": [
+      "45"
+    ],
+    "replace": [
+      [
+        "nine-to-five",
+        "9-to-5"
+      ]
+    ]
+  },
+  "overlays": [
+    {
+      "type": "title",
+      "from": 0,
+      "to": "the pay-0.06",
+      "kicker": "full-time teacher.",
+      "lines": [
+        "Kept her job.",
+        "*+$5,000/month*"
+      ],
+      "linesAt": [
+        0,
+        0
+      ],
+      "size": 96
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "the pay-0.06",
+      "to": "My student-0.06",
+      "top": 560,
+      "items": [
+        {
+          "t": "serif",
+          "text": "the pay is",
+          "size": 90
+        },
+        {
+          "t": "big",
+          "text": "fixed",
+          "at": "fixed",
+          "size": 230,
+          "color": "red"
+        },
+        {
+          "t": "serif",
+          "text": "no matter how many",
+          "at": "no matter",
+          "size": 72,
+          "color": "grey"
+        },
+        {
+          "t": "big",
+          "text": "extra hours",
+          "at": "extra hours",
+          "size": 140
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "from": "She was",
+      "to": "and she knew-0.06",
+      "kicker": "she was",
+      "main": "marking books",
+      "mainAt": "marking",
+      "tail": "until late most nights",
+      "tailAt": "until late"
+    },
+    {
+      "type": "title",
+      "from": "and she knew",
+      "to": "And she didn't-0.06",
+      "kicker": "she knew she'd be on the",
+      "main": "same pay",
+      "mainAt": "same pay",
+      "tail": "next year as this year",
+      "tailAt": "next year"
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "And she didn't-0.06",
+      "to": "So she-0.06",
+      "top": 470,
+      "items": [
+        {
+          "t": "label",
+          "text": "Sultana · full-time teacher",
+          "color": "grey",
+          "size": 42
+        },
+        {
+          "t": "serif",
+          "text": "she didn't think she could build a",
+          "at": "didn't think",
+          "size": 64
+        },
+        {
+          "t": "big",
+          "text": "second income",
+          "at": "second income",
+          "size": 108,
+          "color": "green"
+        },
+        {
+          "t": "serif",
+          "text": "without",
+          "at": "without",
+          "size": 72,
+          "color": "grey"
+        },
+        {
+          "t": "big",
+          "text": "quitting her job",
+          "at": "without",
+          "size": 88,
+          "color": "red",
+          "strikeAt": "her job+0.3"
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "from": "So she",
+      "to": "until she-0.06",
+      "kicker": "she kept teaching & trained in her",
+      "main": "evenings",
+      "mainAt": "evenings",
+      "tail": "and weekends",
+      "tailAt": "evenings"
+    },
+    {
+      "type": "label",
+      "from": "until she",
+      "to": "and then I-0.06",
+      "text": "Ready for live calls",
+      "tilt": -2
+    },
+    {
+      "type": "title",
+      "from": "and then I",
+      "to": "She picked-0.06",
+      "kicker": "and then",
+      "main": "I placed her",
+      "mainAt": "and then",
+      "color": "green"
+    },
+    {
+      "type": "label",
+      "from": "She picked",
+      "to": "how to-0.06",
+      "text": "Picked it up fast",
+      "tilt": -2
+    },
+    {
+      "type": "title",
+      "from": "how to",
+      "to": "Today,-0.08",
+      "kicker": "teachers already know how to",
+      "main": "listen",
+      "mainAt": "listen",
+      "tail": "and read a room",
+      "tailAt": "listen"
+    },
+    {
+      "type": "title",
+      "from": "Today,",
+      "to": "and she's making-0.06",
+      "kicker": "today she's",
+      "main": "still teaching",
+      "mainAt": "still teaching"
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "and she's making-0.06",
+      "to": "You don't-0.06",
+      "top": 500,
+      "items": [
+        {
+          "t": "label",
+          "text": "Sultana · still teaching",
+          "color": "grey",
+          "size": 42
+        },
+        {
+          "t": "serif",
+          "text": "and making",
+          "size": 90
+        },
+        {
+          "t": "big",
+          "text": "$5,000",
+          "at": "$5,000|five thousand",
+          "size": 280,
+          "color": "green"
+        },
+        {
+          "t": "serif",
+          "text": "a month",
+          "at": "a month",
+          "size": 90
+        },
+        {
+          "t": "label",
+          "text": "on top of her salary",
+          "at": "on top",
+          "size": 54,
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "from": "You don't",
+      "to": "So if you're-0.06",
+      "kicker": "you don't have to",
+      "main": "quit your job",
+      "mainAt": "quit",
+      "strikeAt": "to start",
+      "tail": "to start",
+      "tailAt": "to start"
+    },
+    {
+      "type": "title",
+      "from": "So if you're",
+      "to": "and if a role-0.06",
+      "kicker": "so if you're coachable,",
+      "main": "I'll place you",
+      "mainAt": "I'll place",
+      "color": "green",
+      "tail": "with companies I already work with",
+      "tailAt": "I'll place"
+    },
+    {
+      "type": "label",
+      "from": "and if a role",
+      "to": "Click the link-0.06",
+      "text": "Role doesn't work out?",
+      "sub": "I'll put you in the *next one*",
+      "subAt": "work out",
+      "tilt": -2
+    },
+    {
+      "type": "cta",
+      "from": "Click the link",
+      "to": "end+1.0",
+      "text": "Click below",
+      "sub": "Get trained and placed in the next *45 days*",
+      "subAt": "job#3-0.04"
+    },
+    {
+      "type": "screen",
+      "theme": "dark",
+      "from": "get trained-0.04",
+      "to": "job#3-0.04",
+      "top": 560,
+      "items": [
+        {
+          "t": "brand",
+          "text": "Remote Sales Academy",
+          "size": 46
+        },
+        {
+          "t": "big",
+          "text": "For anyone in a 9-5",
+          "color": "white",
+          "size": 84
+        },
+        {
+          "t": "pill",
+          "text": "Get trained",
+          "style": "red",
+          "at": "trained",
+          "size": 60
+        },
+        {
+          "t": "pill",
+          "text": "Get placed",
+          "style": "white",
+          "at": "placed",
+          "size": 60
+        }
+      ]
+    }
+  ],
+  "endCard": null,
+  "tail": 0.2,
+  "formats": [
+    "9x16",
+    "4x5"
+  ],
+  "audioFx": {
+    "highpass": 80,
+    "roomTone": -41,
+    "lufs": -15
+  },
+  "speed": 1.04348
+}

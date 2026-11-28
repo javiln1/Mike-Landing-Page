@@ -1,0 +1,298 @@
+{
+  "slug": "ad3-final",
+  "title": "Mike Ad 3 \u00b7 Sultana (remake) \u00b7 Kling avatar",
+  "standIn": null,
+  "hook": "A",
+  "hooks": {
+    "A": {
+      "spoken": "If you're in a nine-to-five, you don't have to quit your job to start in remote sales.",
+      "pill": null,
+      "title": null
+    }
+  },
+  "body": [
+    "My student Sultana is a full-time teacher, and she didn't think she could build a second income without quitting her job.",
+    "But she trained in her evenings and weekends until she was ready to take live calls, and then I placed her.",
+    "Today she's still teaching, and she's earning from sales on the side.",
+    "And you can do the same.",
+    "So if you're coachable, I'll place you with companies I already work with, and if a role doesn't work out, I'll put you in the next one.",
+    "Click the link below to get trained and placed in a remote sales job in the next forty-five days."
+  ],
+  "voice": {
+    "audio": "~/.rsa/ad-renders/ad3-kling/voice-norm.wav",
+    "words": "~/.rsa/ad-renders/ad3-kling/voice-words.json"
+  },
+  "music": {
+    "path": null,
+    "volume": 0.12
+  },
+  "sfx": false,
+  "clips": {
+    "mike": {
+      "path": "~/.rsa/ad-renders/ad3-kling/ad3-kling-1080-grain.mp4",
+      "sync": true
+    }
+  },
+  "shots": [
+    {
+      "at": 0,
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.06,
+      "focusY": 45
+    },
+    {
+      "at": 6.2,
+      "clip": "mike",
+      "zoom": 1.12,
+      "zoomTo": 1.07,
+      "focusY": 45
+    },
+    {
+      "at": 15.0,
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.05,
+      "focusY": 45
+    },
+    {
+      "at": "So if you're-0.05",
+      "clip": "mike",
+      "zoom": 1.16,
+      "zoomTo": 1.11,
+      "focusY": 45
+    },
+    {
+      "at": 27.4,
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.05,
+      "focusY": 45
+    }
+  ],
+  "captions": {
+    "maxWords": 3,
+    "maxChars": 18,
+    "emphasis": [
+      "45"
+    ],
+    "replace": [
+      [
+        "nine-to-five",
+        "9-to-5"
+      ]
+    ]
+  },
+  "overlays": [
+    {
+      "type": "title",
+      "from": 0,
+      "to": "My student-0.06",
+      "kicker": "full-time teacher.",
+      "lines": [
+        "Kept her job.",
+        "*Got placed.*"
+      ],
+      "linesAt": [
+        0,
+        0
+      ],
+      "size": 120
+    },
+    {
+      "type": "photo",
+      "from": "My student",
+      "to": "and she-0.08",
+      "src": "~/.rsa/ad-media/proof/sultana-zoom.jpg",
+      "w": 760,
+      "tilt": -3
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "and she-0.08",
+      "to": "trained-0.05",
+      "top": 470,
+      "items": [
+        {
+          "t": "label",
+          "text": "Sultana \u00b7 full-time teacher",
+          "color": "grey",
+          "size": 42
+        },
+        {
+          "t": "serif",
+          "text": "she didn't think she could build a",
+          "at": "didn't think",
+          "size": 64
+        },
+        {
+          "t": "big",
+          "text": "second income",
+          "at": "second income",
+          "size": 108,
+          "color": "green"
+        },
+        {
+          "t": "serif",
+          "text": "without",
+          "at": "without",
+          "size": 72,
+          "color": "grey"
+        },
+        {
+          "t": "big",
+          "text": "quitting her job",
+          "at": "without",
+          "size": 88,
+          "color": "red",
+          "strikeAt": "but she"
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "from": "trained-0.05",
+      "to": "until she-0.06",
+      "kicker": "she trained in her",
+      "main": "evenings",
+      "mainAt": "trained",
+      "tail": "and weekends",
+      "tailAt": "evenings"
+    },
+    {
+      "type": "label",
+      "from": "until she",
+      "to": "and then I-0.06",
+      "text": "Ready for live calls",
+      "tilt": -2
+    },
+    {
+      "type": "title",
+      "from": "and then I",
+      "to": "Today,-0.08",
+      "kicker": "and then",
+      "main": "I placed her",
+      "mainAt": "and then",
+      "color": "green"
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "Today,-0.08",
+      "to": "and you can-0.05",
+      "top": 560,
+      "items": [
+        {
+          "t": "serif",
+          "text": "today she's",
+          "size": 90
+        },
+        {
+          "t": "big",
+          "text": "still teaching",
+          "at": "still teaching",
+          "size": 100
+        },
+        {
+          "t": "serif",
+          "text": "and earning from",
+          "at": "and she's",
+          "size": 80,
+          "color": "grey"
+        },
+        {
+          "t": "big",
+          "text": "sales on the side",
+          "at": "earning",
+          "size": 83,
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "from": "and you can",
+      "to": "So if you're-0.06",
+      "kicker": "and you can",
+      "main": "do the same",
+      "mainAt": "and you can"
+    },
+    {
+      "type": "title",
+      "from": "So if you're",
+      "to": "and if a role-0.06",
+      "kicker": "so if you're coachable,",
+      "main": "I'll place you",
+      "mainAt": "I'll place",
+      "color": "green",
+      "tail": "with companies I already work with",
+      "tailAt": "I'll place"
+    },
+    {
+      "type": "label",
+      "from": "and if a role",
+      "to": "Click the link-0.06",
+      "text": "Role doesn't work out?",
+      "sub": "I'll put you in the *next one*",
+      "subAt": "work out",
+      "tilt": -2
+    },
+    {
+      "type": "cta",
+      "from": "Click the link",
+      "to": "end+0.8",
+      "text": "Click below",
+      "sub": "Get trained and placed in the next *45 days*",
+      "subAt": "job#3-0.04"
+    },
+    {
+      "type": "screen",
+      "theme": "dark",
+      "from": "get trained-0.04",
+      "to": "job#3-0.04",
+      "top": 560,
+      "items": [
+        {
+          "t": "brand",
+          "text": "Remote Sales Academy",
+          "size": 46
+        },
+        {
+          "t": "big",
+          "text": "For anyone in a 9-5",
+          "color": "white",
+          "size": 84
+        },
+        {
+          "t": "pill",
+          "text": "Get trained",
+          "style": "red",
+          "at": "trained",
+          "size": 60
+        },
+        {
+          "t": "pill",
+          "text": "Get placed",
+          "style": "white",
+          "at": "placed",
+          "size": 60
+        }
+      ]
+    }
+  ],
+  "endCard": {
+    "duration": 4.5,
+    "headline": [
+      "Not a course.",
+      "A placement."
+    ],
+    "sub": "For anyone in a 9-5 who's coachable. Not for you if you just want another course to watch.",
+    "button": "Learn More"
+  },
+  "tail": 0.8,
+  "formats": [
+    "9x16",
+    "4x5"
+  ]
+}

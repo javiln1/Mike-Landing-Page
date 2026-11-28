@@ -1,0 +1,401 @@
+{
+  "slug": "ad4b-final",
+  "title": "Mike Ad 4b · Jason (still asking your boss for a day off?) · Kling avatar",
+  "standIn": null,
+  "hook": "A",
+  "hooks": {
+    "A": {
+      "spoken": "If you're in a sales job and you still have to ask your boss for a day off, I've been there.",
+      "pill": null,
+      "title": null
+    }
+  },
+  "body": [
+    "I once asked for my birthday off to spend it with my girlfriend, and I got told no.",
+    "And my student Jason had it worse. He was an insurance broker, and when he asked for time off to go home and see family he hadn't seen in nearly twenty years, they told him no.",
+    "So he trained with me, and in his best month he made six thousand seven hundred dollars in commission.",
+    "He's left that job, and since then he's been to Amsterdam and Tenerife, on his own time.",
+    "You already know how to sell, and in remote sales you get paid for what you close, not for the hours you sit at a desk, so your days off are yours to decide.",
+    "So if you're coachable, I'll place you with companies I already work with, and if a role doesn't work out, I'll put you in the next one.",
+    "Click the link below to get trained and placed in a remote sales job in the next forty-five days."
+  ],
+  "voice": {
+    "audio": "~/.rsa/ad-renders/ad4b-fix1-kling/voice.wav",
+    "words": "~/.rsa/ad-renders/ad4b-fix1-kling/voice-words.json"
+  },
+  "music": {
+    "path": "~/.rsa/ad-renders/music-test/r-pulse2-0.mp3",
+    "underVoice": 18,
+    "fadeOut": 1.5
+  },
+  "sfx": false,
+  "clips": {
+    "mike": {
+      "path": "~/.rsa/ad-renders/ad4b-fix1-kling/ad4b-fix1-1080-grain.mp4",
+      "sync": true
+    }
+  },
+  "shots": [
+    {
+      "at": 0,
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.06,
+      "focusY": 45
+    },
+    {
+      "at": "it with my+0.03",
+      "clip": "mike",
+      "zoom": 1.12,
+      "zoomTo": 1.07,
+      "focusY": 45
+    },
+    {
+      "at": "20 years+0.24",
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.05,
+      "focusY": 45
+    },
+    {
+      "at": "$6,700 in commission+0.49",
+      "clip": "mike",
+      "zoom": 1.08,
+      "zoomTo": 1.03,
+      "focusY": 45
+    },
+    {
+      "at": "So if you're-0.05",
+      "clip": "mike",
+      "zoom": 1.16,
+      "zoomTo": 1.11,
+      "focusY": 45
+    },
+    {
+      "at": "placed in a+0.3",
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.05,
+      "focusY": 45
+    }
+  ],
+  "captions": {
+    "maxWords": 3,
+    "maxChars": 18,
+    "emphasis": [
+      "45"
+    ],
+    "replace": [
+      [
+        "work out",
+        "work out"
+      ],
+      [
+        "next one",
+        "next one"
+      ]
+    ]
+  },
+  "overlays": [
+    {
+      "type": "title",
+      "from": 0,
+      "to": "I've been-0.06",
+      "lines": [
+        "In a sales job?",
+        "Still asking your boss",
+        "for a ~day off?~"
+      ],
+      "linesAt": [
+        0,
+        0,
+        0
+      ],
+      "size": 100
+    },
+    {
+      "type": "title",
+      "from": "I've been",
+      "to": "my birthday-0.1",
+      "kicker": "I've",
+      "main": "been there",
+      "mainAt": "I've been"
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "my birthday-0.1",
+      "to": "And my student-0.06",
+      "top": 520,
+      "items": [
+        {
+          "t": "window",
+          "title": "Day off request",
+          "rows": [
+            {
+              "k": "Day off",
+              "v": "My birthday",
+              "at": "birthday"
+            },
+            {
+              "k": "With",
+              "v": "My girlfriend",
+              "at": "girlfriend"
+            }
+          ],
+          "stamp": "DECLINED",
+          "stampAt": "told no"
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "from": "And my student",
+      "to": "He was-0.06",
+      "kicker": "my student Jason had it",
+      "main": "~worse~",
+      "mainAt": "worse"
+    },
+    {
+      "type": "label",
+      "from": "He was",
+      "to": "and when he-0.06",
+      "text": "Jason · ex insurance broker",
+      "tilt": -2
+    },
+    {
+      "type": "title",
+      "from": "and when he",
+      "to": "family-0.06",
+      "kicker": "he asked for time off to",
+      "main": "go home",
+      "mainAt": "go home",
+      "tail": "and see family",
+      "tailAt": "go home"
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "family-0.06",
+      "to": "So he trained+0.3",
+      "top": 520,
+      "items": [
+        {
+          "t": "serif",
+          "text": "family he hadn't seen in",
+          "size": 72
+        },
+        {
+          "t": "serif",
+          "text": "nearly",
+          "at": "nearly",
+          "size": 90,
+          "color": "grey"
+        },
+        {
+          "t": "big",
+          "text": "20 years",
+          "at": "20|twenty",
+          "size": 200
+        },
+        {
+          "t": "serif",
+          "text": "and they told him",
+          "at": "years",
+          "size": 80,
+          "color": "grey"
+        },
+        {
+          "t": "big",
+          "text": "no.",
+          "at": "they told",
+          "size": 230,
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "from": "So he trained+0.3",
+      "to": "in his best-0.06",
+      "kicker": "so he",
+      "main": "trained with me",
+      "mainAt": "So he trained+0.3"
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "in his best-0.06",
+      "to": "He's left-0.06",
+      "top": 520,
+      "items": [
+        {
+          "t": "label",
+          "text": "Jason",
+          "color": "grey",
+          "size": 46
+        },
+        {
+          "t": "serif",
+          "text": "in his",
+          "size": 90
+        },
+        {
+          "t": "big",
+          "text": "best month",
+          "at": "best month",
+          "size": 128
+        },
+        {
+          "t": "big",
+          "text": "$6,700",
+          "at": "$6,700|six thousand",
+          "size": 270,
+          "color": "green"
+        },
+        {
+          "t": "label",
+          "text": "in commission",
+          "at": "commission",
+          "size": 54,
+          "color": "grey"
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "from": "He's left",
+      "to": "since then-0.06",
+      "kicker": "he's",
+      "main": "left that job",
+      "mainAt": "He's left",
+      "color": "green"
+    },
+    {
+      "type": "title",
+      "from": "since then",
+      "to": "You already-0.06",
+      "kicker": "since then he's been to",
+      "lines": [
+        "Amsterdam",
+        "& Tenerife"
+      ],
+      "linesAt": [
+        "Amsterdam",
+        "Tenerife"
+      ],
+      "size": 104,
+      "tail": "on his *own time*",
+      "tailAt": "Tenerife"
+    },
+    {
+      "type": "title",
+      "from": "You already",
+      "to": "and in remote-0.06",
+      "kicker": "you already know",
+      "main": "how to sell",
+      "mainAt": "You already"
+    },
+    {
+      "type": "title",
+      "from": "and in remote",
+      "to": "not for-0.06",
+      "kicker": "in remote sales you get paid for",
+      "main": "what you close",
+      "mainAt": "you get paid",
+      "color": "green"
+    },
+    {
+      "type": "title",
+      "from": "not for",
+      "to": "So your-0.06",
+      "kicker": "not for the hours you",
+      "main": "sit at a desk",
+      "mainAt": "not for",
+      "strikeAt": "desk+0.3"
+    },
+    {
+      "type": "title",
+      "from": "So your",
+      "to": "So if you're-0.06",
+      "kicker": "your days off are",
+      "main": "yours to decide",
+      "mainAt": "yours",
+      "color": "green"
+    },
+    {
+      "type": "title",
+      "from": "So if you're",
+      "to": "and if a role-0.06",
+      "kicker": "so if you're coachable,",
+      "main": "I'll place you",
+      "mainAt": "I'll place",
+      "color": "green",
+      "tail": "with companies I already work with",
+      "tailAt": "I'll place"
+    },
+    {
+      "type": "label",
+      "from": "and if a role",
+      "to": "Click the link-0.06",
+      "text": "Role doesn't work out?",
+      "sub": "I'll put you in the *next one*",
+      "subAt": "work out",
+      "tilt": -2
+    },
+    {
+      "type": "cta",
+      "from": "Click the link",
+      "to": "end+1.0",
+      "text": "Click below",
+      "sub": "Get trained and placed in the next *45 days*",
+      "subAt": "job#3-0.04"
+    },
+    {
+      "type": "screen",
+      "theme": "dark",
+      "from": "get trained-0.04",
+      "to": "job#3-0.04",
+      "top": 560,
+      "items": [
+        {
+          "t": "brand",
+          "text": "Remote Sales Academy",
+          "size": 46
+        },
+        {
+          "t": "big",
+          "text": "For salespeople",
+          "color": "white",
+          "size": 84
+        },
+        {
+          "t": "pill",
+          "text": "Get trained",
+          "style": "red",
+          "at": "trained",
+          "size": 60
+        },
+        {
+          "t": "pill",
+          "text": "Get placed",
+          "style": "white",
+          "at": "placed",
+          "size": 60
+        }
+      ]
+    }
+  ],
+  "endCard": null,
+  "tail": 0.2,
+  "formats": [
+    "9x16",
+    "4x5"
+  ],
+  "audioFx": {
+    "highpass": 80,
+    "roomTone": -41,
+    "lufs": -15
+  },
+  "speed": 1.04348
+}

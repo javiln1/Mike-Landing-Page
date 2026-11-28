@@ -1,0 +1,384 @@
+{
+  "slug": "ad2-final",
+  "title": "Mike Ad 2 \u00b7 5 Reasons (new hook) \u00b7 Kling avatar",
+  "standIn": null,
+  "hook": "A",
+  "hooks": {
+    "A": {
+      "spoken": "If you sell for a living, you don't need another course. You need a placement.",
+      "pill": null,
+      "title": null
+    }
+  },
+  "body": [
+    "Here's five reasons to go remote, and I've saved the big one for last.",
+    "My student Zane made the switch, and went from making fifteen hundred dollars a month in his old sales job to making nine thousand.",
+    "First, you can work from anywhere. Second, you set your own hours. Third, you get paid for what you close, not for looking busy. Fourth, you're not fighting three people for the same week off in August.",
+    "And the fifth one, the big one, is placement.",
+    "You already know how to sell. You just need to get in front of the right companies.",
+    "So if you're coachable, I'll place you with companies I already work with, and if a role doesn't work out, I'll put you in the next one.",
+    "Click the link below to get trained and placed in a remote sales job in the next forty-five days."
+  ],
+  "voice": {
+    "audio": "~/.rsa/ad-renders/ad2-kling/voice-norm.wav",
+    "words": "~/.rsa/ad-renders/ad2-kling/voice-words.json"
+  },
+  "music": {
+    "path": null,
+    "volume": 0.12
+  },
+  "sfx": false,
+  "clips": {
+    "mike": {
+      "path": "~/.rsa/ad-renders/ad2-kling/ad2-kling-1080-grain.mp4",
+      "sync": true
+    }
+  },
+  "shots": [
+    {
+      "at": 0,
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.06,
+      "focusY": 45
+    },
+    {
+      "at": 9.9,
+      "clip": "mike",
+      "zoom": 1.12,
+      "zoomTo": 1.07,
+      "focusY": 45
+    },
+    {
+      "at": 25.9,
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.05,
+      "focusY": 45
+    },
+    {
+      "at": 29.1,
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.04,
+      "focusY": 45
+    },
+    {
+      "at": "So if you're-0.05",
+      "clip": "mike",
+      "zoom": 1.16,
+      "zoomTo": 1.11,
+      "focusY": 45
+    },
+    {
+      "at": 41.3,
+      "clip": "mike",
+      "zoom": 1.0,
+      "zoomTo": 1.05,
+      "focusY": 45
+    }
+  ],
+  "captions": {
+    "maxWords": 3,
+    "maxChars": 18,
+    "emphasis": [
+      "45"
+    ],
+    "replace": [
+      [
+        "five reasons",
+        "5 reasons"
+      ],
+      [
+        "three people",
+        "3 people"
+      ]
+    ]
+  },
+  "overlays": [
+    {
+      "type": "title",
+      "from": 0,
+      "to": "Here's-0.03",
+      "kicker": "if you sell for a living:",
+      "color": "white",
+      "tail": "in a remote sales role",
+      "tailAt": 0,
+      "lines": [
+        "Not another course.",
+        "*A placement*"
+      ],
+      "linesAt": [
+        0,
+        0
+      ],
+      "size": 120
+    },
+    {
+      "type": "title",
+      "from": "Here's",
+      "to": "and I've saved-0.04",
+      "kicker": "here's",
+      "main": "5 reasons",
+      "mainAt": "five reasons",
+      "tail": "to go remote",
+      "tailAt": "five reasons"
+    },
+    {
+      "type": "title",
+      "from": "and I've saved",
+      "to": "My student-0.08",
+      "kicker": "and I've saved",
+      "main": "the big one",
+      "mainAt": "the big one",
+      "tail": "for last",
+      "tailAt": "for last"
+    },
+    {
+      "type": "photo",
+      "from": "My student",
+      "to": "and went-0.05",
+      "src": "~/.rsa/ad-media/proof/zane-yt.jpg",
+      "w": 560,
+      "tilt": -3
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "and went-0.05",
+      "to": "First,-0.08",
+      "top": 500,
+      "items": [
+        {
+          "t": "label",
+          "text": "My student Zane",
+          "color": "grey",
+          "size": 46
+        },
+        {
+          "t": "serif",
+          "text": "went from",
+          "at": "went from",
+          "size": 96
+        },
+        {
+          "t": "big",
+          "text": "$1,500",
+          "at": "fifteen hundred|$1,500",
+          "size": 270,
+          "strikeAt": "to making"
+        },
+        {
+          "t": "serif",
+          "text": "a month in his old sales job",
+          "at": "a month",
+          "size": 66,
+          "color": "grey"
+        },
+        {
+          "t": "big",
+          "text": "$9,000",
+          "at": "nine thousand|$9,000",
+          "size": 290,
+          "color": "green"
+        },
+        {
+          "t": "label",
+          "text": "a month",
+          "at": "nine thousand|$9,000",
+          "size": 50,
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "label",
+      "from": "First,",
+      "to": "Second,-0.06",
+      "text": "1. Work from anywhere",
+      "tilt": -2
+    },
+    {
+      "type": "label",
+      "from": "Second,",
+      "to": "Third,-0.06",
+      "text": "2. Your own hours",
+      "tilt": 2
+    },
+    {
+      "type": "label",
+      "from": "Third,",
+      "to": "not for-0.06",
+      "text": "3. Paid for what you close",
+      "tilt": -2
+    },
+    {
+      "type": "title",
+      "from": "not for",
+      "to": "Fourth,-0.06",
+      "kicker": "not for",
+      "main": "looking busy",
+      "mainAt": "looking",
+      "strikeAt": "busy"
+    },
+    {
+      "type": "label",
+      "from": "Fourth,",
+      "to": "the same week-0.06",
+      "text": "4. Your time off is yours",
+      "tilt": 2
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "the same week-0.06",
+      "to": "the big one#2-0.04",
+      "top": 520,
+      "items": [
+        {
+          "t": "window",
+          "title": "Annual leave request",
+          "rows": [
+            {
+              "k": "Same week requested by",
+              "v": "3 people",
+              "avatars": [
+                "JM",
+                "SK",
+                "RP"
+              ]
+            },
+            {
+              "k": "Week off",
+              "v": "Aug 11 \u2013 15",
+              "at": "week off"
+            }
+          ],
+          "stamp": "DECLINED",
+          "stampAt": "in August"
+        }
+      ]
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "the big one#2-0.04",
+      "to": "You already-0.04",
+      "top": 680,
+      "items": [
+        {
+          "t": "pill",
+          "text": "5. The big one",
+          "style": "red",
+          "size": 66
+        },
+        {
+          "t": "big",
+          "text": "Placement",
+          "color": "red",
+          "at": "placement",
+          "size": 152
+        },
+        {
+          "t": "pill",
+          "text": "Not a course",
+          "style": "black",
+          "at": "placement+0.3",
+          "size": 64
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "from": "You already",
+      "to": "You just need-0.06",
+      "kicker": "you already know",
+      "main": "how to sell",
+      "mainAt": "already know|already"
+    },
+    {
+      "type": "title",
+      "from": "You just need",
+      "to": "So if you're-0.06",
+      "kicker": "get in front of the",
+      "main": "right companies",
+      "mainAt": "right companies"
+    },
+    {
+      "type": "title",
+      "from": "So if you're",
+      "to": "And if a role-0.06",
+      "kicker": "so if you're coachable,",
+      "main": "I'll place you",
+      "mainAt": "I'll place",
+      "color": "green",
+      "tail": "with companies I already work with",
+      "tailAt": "I'll place"
+    },
+    {
+      "type": "label",
+      "from": "And if a role",
+      "to": "Click the link-0.06",
+      "text": "Role doesn't work out?",
+      "sub": "I'll put you in the *next one*",
+      "subAt": "work out",
+      "tilt": -2
+    },
+    {
+      "type": "cta",
+      "from": "Click the link",
+      "to": "end+0.8",
+      "text": "Click below",
+      "sub": "Get trained and placed in the next *45 days*",
+      "subAt": "job#2-0.04"
+    },
+    {
+      "type": "screen",
+      "theme": "dark",
+      "from": "get trained-0.04",
+      "to": "job#2-0.04",
+      "top": 560,
+      "items": [
+        {
+          "t": "brand",
+          "text": "Remote Sales Academy",
+          "size": 46
+        },
+        {
+          "t": "big",
+          "text": "For salespeople",
+          "color": "white",
+          "size": 84
+        },
+        {
+          "t": "pill",
+          "text": "Get trained",
+          "style": "red",
+          "at": "trained",
+          "size": 60
+        },
+        {
+          "t": "pill",
+          "text": "Get placed",
+          "style": "white",
+          "at": "placed",
+          "size": 60
+        }
+      ]
+    }
+  ],
+  "endCard": {
+    "duration": 4.5,
+    "headline": [
+      "Not a course.",
+      "A placement."
+    ],
+    "sub": "For salespeople who are coachable. Not for you if you just want another course to watch.",
+    "button": "Learn More"
+  },
+  "tail": 0.8,
+  "formats": [
+    "9x16",
+    "4x5"
+  ]
+}

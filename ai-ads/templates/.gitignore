@@ -1,0 +1,16 @@
+# Installed or generated, never committed
+node_modules/
+template/assets/vendor/
+.hyperframes/
+
+# Media never goes in the repo: ad files point at it by absolute path,
+# renders go to ~/.rsa/ad-renders/
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.wav
+*.aac
+*.webm
+*.png
+*.jpg

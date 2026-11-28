@@ -1,0 +1,332 @@
+{
+  "slug": "mike-ad1-standin",
+  "title": "Mike Ad 1 · 5 Reasons (Remake) · STAND-IN",
+  "standIn": "STAND-IN · OLD FOOTAGE · GUIDE VO · NOT FOR LAUNCH",
+  "hook": "A",
+  "hooks": {
+    "A": {
+      "spoken": "If you're in a nine-to-five sales job, here's five reasons to go remote.",
+      "pill": "9-5 salespeople:",
+      "title": "5 reasons to go remote"
+    },
+    "B": {
+      "spoken": "If you sell for a living, here's five reasons to do it from home.",
+      "pill": "You sell for a living?",
+      "title": "5 reasons to do it from home"
+    },
+    "C": {
+      "spoken": "Nine-to-five salespeople are going remote. Here's five reasons why.",
+      "pill": "Why 9-5 salespeople",
+      "title": "are going remote"
+    }
+  },
+  "body": [
+    "My student Zane made the switch, and went from making fifteen hundred dollars a month in his old sales job to making nine thousand.",
+    "First, you can work from anywhere.",
+    "Second, you set your own hours.",
+    "Third, you get paid for what you close, not for looking busy.",
+    "Fourth, you're not fighting three people for the same week off in August.",
+    "And the fifth one, the big one, is placement.",
+    "If you already know how to sell, you don't need another course. You just need to get in front of the right companies.",
+    "So if you're coachable, I'll place you with companies I already work with, and if a role doesn't work out, I'll put you in the next one.",
+    "Click the link below to get trained and placed in a remote sales job in the next 45 days."
+  ],
+  "voice": {
+    "audio": null,
+    "words": null,
+    "wps": 2.9,
+    "guide": true
+  },
+  "music": {
+    "path": null,
+    "volume": 0.12
+  },
+  "clips": {
+    "mike": {
+      "path": "~/.rsa/ad-media/winners/5-reasons.mp4",
+      "blurBand": [
+        1036,
+        1128,
+        140,
+        940
+      ]
+    }
+  },
+  "shots": [
+    {
+      "at": 0,
+      "clip": "mike",
+      "in": 23.0
+    },
+    {
+      "at": "here's five|here's 5",
+      "clip": "mike",
+      "in": 38.9,
+      "zoom": 1.14
+    },
+    {
+      "at": "My student",
+      "clip": "mike",
+      "in": 45.0
+    },
+    {
+      "at": "and went from",
+      "clip": "mike",
+      "in": 9.55
+    },
+    {
+      "at": "fifteen hundred|$1,500",
+      "clip": "mike",
+      "in": 39.0
+    },
+    {
+      "at": "in his old",
+      "clip": "mike",
+      "in": 23.9
+    },
+    {
+      "at": "First,",
+      "clip": "mike",
+      "in": 24.6,
+      "zoom": 1.18
+    },
+    {
+      "at": "Second,",
+      "clip": "mike",
+      "in": 38.9
+    },
+    {
+      "at": "Third,",
+      "clip": "mike",
+      "in": 23.0,
+      "zoom": 1.15
+    },
+    {
+      "at": "not for looking",
+      "clip": "mike",
+      "in": 33.75
+    },
+    {
+      "at": "Fourth,",
+      "clip": "mike",
+      "in": 44.98,
+      "zoom": 1.12
+    },
+    {
+      "at": "for the same week",
+      "clip": "mike",
+      "in": 24.6
+    },
+    {
+      "at": "And the fifth",
+      "clip": "mike",
+      "in": 38.9
+    },
+    {
+      "at": "is placement",
+      "clip": "mike",
+      "in": 21.6,
+      "zoom": 1.12
+    },
+    {
+      "at": "If you already",
+      "clip": "mike",
+      "in": 23.0
+    },
+    {
+      "at": "you don't need",
+      "clip": "mike",
+      "in": 45.0,
+      "zoom": 1.15
+    },
+    {
+      "at": "You just need",
+      "clip": "mike",
+      "in": 29.6
+    },
+    {
+      "at": "in front of",
+      "clip": "mike",
+      "in": 38.9,
+      "zoom": 1.15
+    },
+    {
+      "at": "So if you're coachable",
+      "clip": "mike",
+      "in": 24.7
+    },
+    {
+      "at": "with companies",
+      "clip": "mike",
+      "in": 38.9
+    },
+    {
+      "at": "and if a role",
+      "clip": "mike",
+      "in": 23.2,
+      "zoom": 1.15
+    },
+    {
+      "at": "I'll put you",
+      "clip": "mike",
+      "in": 45.0
+    },
+    {
+      "at": "Click the link",
+      "clip": "mike",
+      "in": 24.5,
+      "zoom": 1.12
+    },
+    {
+      "at": "placed in a remote",
+      "clip": "mike",
+      "in": 38.9
+    },
+    {
+      "at": "in the next 45",
+      "clip": "mike",
+      "in": 45.0,
+      "zoom": 1.12
+    },
+    {
+      "at": "end+0.4",
+      "clip": "mike",
+      "in": 23.5
+    }
+  ],
+  "captions": {
+    "maxWords": 3,
+    "maxChars": 16,
+    "emphasis": [
+      "Zane",
+      "$1,500",
+      "$9,000",
+      "anywhere",
+      "hours",
+      "close",
+      "August",
+      "placement",
+      "coachable",
+      "place",
+      "next",
+      "below",
+      "45"
+    ],
+    "replace": [
+      [
+        "nine-to-five|9 to 5",
+        "9-5"
+      ],
+      [
+        "fifteen hundred dollars",
+        "$1,500"
+      ],
+      [
+        "nine thousand",
+        "$9,000"
+      ]
+    ]
+  },
+  "overlays": [
+    {
+      "type": "proof",
+      "from": "My student",
+      "to": "First,-0.3",
+      "name": "Zane",
+      "figure": "$1,500 → $9,000/mo",
+      "revealTo": "in his old"
+    },
+    {
+      "type": "label",
+      "from": "First,",
+      "to": "Second,-0.1",
+      "text": "1. Work from anywhere"
+    },
+    {
+      "type": "label",
+      "from": "Second,",
+      "to": "Third,-0.1",
+      "text": "2. Your own hours"
+    },
+    {
+      "type": "label",
+      "from": "Third,",
+      "to": "Fourth,-0.1",
+      "text": "3. Paid for what you close"
+    },
+    {
+      "type": "label",
+      "from": "Fourth,",
+      "to": "And the fifth-0.1",
+      "text": "4. Your time off is yours"
+    },
+    {
+      "type": "card",
+      "pos": "low",
+      "from": "three people",
+      "to": "And the fifth-0.1",
+      "title": "Leave request · Aug 11–15",
+      "lines": [],
+      "stamp": "Declined"
+    },
+    {
+      "type": "label",
+      "style": "red",
+      "from": "the big one",
+      "to": "If you already-0.1",
+      "text": "5. Placement",
+      "sub": "Not a course"
+    },
+    {
+      "type": "label",
+      "from": "If you already",
+      "to": "You just need-0.1",
+      "text": "You can already sell"
+    },
+    {
+      "type": "label",
+      "from": "You just need",
+      "to": "So if you're-0.1",
+      "text": "Get in front of the right companies"
+    },
+    {
+      "type": "label",
+      "from": "So if you're",
+      "to": "I'll place you-0.05",
+      "text": "Coachable?"
+    },
+    {
+      "type": "label",
+      "from": "I'll place you",
+      "to": "and if a role-0.1",
+      "text": "Placed with companies I work with"
+    },
+    {
+      "type": "label",
+      "from": "and if a role",
+      "to": "Click the link-0.1",
+      "text": "Role doesn't fit? Next one."
+    },
+    {
+      "type": "cta",
+      "from": "Click the link",
+      "to": "end+0.4",
+      "text": "Click below",
+      "sub": "Get trained and placed in the next 45 days"
+    }
+  ],
+  "endCard": {
+    "duration": 3.0,
+    "headline": [
+      "Not a course.",
+      "A placement."
+    ],
+    "sub": "For salespeople who are coachable. Not for you if you just want another course to watch.",
+    "button": "Learn More"
+  },
+  "tail": 0.4,
+  "formats": [
+    "9x16",
+    "4x5"
+  ]
+}
