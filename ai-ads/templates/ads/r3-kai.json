@@ -1,0 +1,172 @@
+{
+  "slug": "r3-kai-final",
+  "title": "Mike R3 · Kai (customer care, not on commission) · Kling avatar",
+  "standIn": null,
+  "hook": "A",
+  "hooks": {
+    "A": {
+      "spoken": "If you work in customer service, you're on the phones all day, just not on commission.",
+      "pill": null,
+      "title": null
+    }
+  },
+  "body": [
+    "My student Kai worked in customer care on about eighteen hundred a month.",
+    "He kept his job while he trained with me, and once I placed him, he took his sales calls in the evenings.",
+    "Within his first two months, he made just over five thousand dollars in commission in one month, and he's since quit that job to do this full time.",
+    "So if you're on the phones all day, you already have the skill that matters, you're just not on commission for it.",
+    "If you're coachable, I'll place you with companies I already work with, and if a role doesn't work out, I'll put you in the next one.",
+    "Click the link below to get trained and placed in a remote sales job in the next forty-five days."
+  ],
+  "voice": {
+    "audio": "~/.rsa/ad-renders/r3-kai-kling/voice.wav",
+    "words": "~/.rsa/ad-renders/r3-kai-kling/voice-words.json"
+  },
+  "music": {
+    "path": "~/.rsa/ad-renders/music-test/r-pulse2-steady.wav",
+    "underVoice": 18,
+    "fadeOut": 1.5
+  },
+  "sfx": false,
+  "clips": {
+    "mike": {
+      "path": "~/.rsa/ad-renders/r3-kai-kling/r3-kai-1080-grain.mp4",
+      "sync": true
+    }
+  },
+  "shots": [
+    { "at": 0, "clip": "mike", "zoom": 1.0, "zoomTo": 1.06, "focusY": 45 },
+    { "at": "on about+0.3", "clip": "mike", "zoom": 1.12, "zoomTo": 1.07, "focusY": 45 },
+    { "at": "Within+0.3", "clip": "mike", "zoom": 1.0, "zoomTo": 1.05, "focusY": 45 },
+    { "at": "So if you're-0.2", "clip": "mike", "zoom": 1.0, "zoomTo": 1.1, "focusY": 45 },
+    { "at": "If you're coachable-0.05", "clip": "mike", "zoom": 1.16, "zoomTo": 1.11, "focusY": 45 },
+    { "at": "in a remote", "clip": "mike", "zoom": 1.0, "zoomTo": 1.05, "focusY": 45 }
+  ],
+  "captions": {
+    "maxWords": 3,
+    "maxChars": 18,
+    "emphasis": ["45"],
+    "replace": [["1,800|eighteen hundred", "1,800"], ["work out", "work out"], ["next one", "next one"]]
+  },
+  "overlays": [
+    {
+      "type": "title",
+      "from": 0,
+      "to": "My student-0.06",
+      "lines": ["Customer service?", "On the phones all day", "Just ~not on commission~"],
+      "linesAt": [0, 0, "just not"],
+      "size": 92
+    },
+    {
+      "type": "label",
+      "from": "My student",
+      "to": "on about-0.06",
+      "text": "Kai · Customer care",
+      "tilt": -2
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "on about-0.06",
+      "to": "He kept-0.06",
+      "top": 560,
+      "items": [
+        { "t": "label", "text": "Kai · customer care", "color": "grey", "size": 46 },
+        { "t": "serif", "text": "on about", "size": 90 },
+        { "t": "big", "text": "1,800", "at": "1,800|1800|eighteen hundred", "size": 280 },
+        { "t": "serif", "text": "a month", "at": "a month", "size": 90 }
+      ]
+    },
+    {
+      "type": "title",
+      "from": "He kept",
+      "to": "and once I-0.06",
+      "kicker": "kept his job",
+      "main": "→ Trained",
+      "mainAt": "trained"
+    },
+    {
+      "type": "title",
+      "from": "and once I",
+      "to": "Within-0.06",
+      "kicker": "and then",
+      "main": "→ Placed",
+      "mainAt": "placed",
+      "color": "green",
+      "tail": "sales calls in the evenings",
+      "tailAt": "sales calls"
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "Within-0.06",
+      "to": "So if you're-0.06",
+      "top": 480,
+      "items": [
+        { "t": "label", "text": "First 2 months", "color": "grey", "size": 50 },
+        { "t": "serif", "text": "he made just over", "at": "he made", "size": 80 },
+        { "t": "big", "text": "$5,000+", "at": "$5,000|5,000|five thousand", "size": 250, "color": "green" },
+        { "t": "serif", "text": "commission in one month", "at": "in commission", "size": 80 },
+        { "t": "pill", "text": "Since went full time", "style": "black", "at": "quit", "size": 60 }
+      ]
+    },
+    {
+      "type": "title",
+      "from": "you already",
+      "to": "You're just-0.06",
+      "kicker": "same phone skill",
+      "main": "Now on commission",
+      "mainAt": "the skill",
+      "color": "green"
+    },
+    {
+      "type": "title",
+      "from": "If you're coachable",
+      "to": "and if a role-0.06",
+      "kicker": "coachable?",
+      "main": "Placed",
+      "mainAt": "I'll place",
+      "color": "green",
+      "tail": "with companies I work with",
+      "tailAt": "I'll place"
+    },
+    {
+      "type": "label",
+      "from": "and if a role",
+      "to": "Click the link-0.06",
+      "text": "Role doesn't work out?",
+      "sub": "*Next one.*",
+      "subAt": "work out",
+      "tilt": -2
+    },
+    {
+      "type": "cta",
+      "from": "Click the link",
+      "to": "end+1.0",
+      "text": "Click below",
+      "sub": "Trained + placed · next *45 days*",
+      "subAt": "sales job-0.04"
+    },
+    {
+      "type": "screen",
+      "theme": "dark",
+      "from": "get trained-0.04",
+      "to": "sales job-0.04",
+      "top": 600,
+      "items": [
+        { "t": "brand", "text": "Remote Sales Academy", "size": 46 },
+        { "t": "pill", "text": "Trained", "style": "red", "at": "trained#2", "size": 72 },
+        { "t": "pill", "text": "+ Placed", "style": "white", "at": "placed#2", "size": 72 }
+      ]
+    }
+  ],
+  "endCard": null,
+  "tail": 0.2,
+  "formats": ["9x16", "4x5"],
+  "audioFx": {
+    "highpass": 80,
+    "roomTone": -41,
+    "lufs": -15
+  },
+  "speed": 1.04348
+}

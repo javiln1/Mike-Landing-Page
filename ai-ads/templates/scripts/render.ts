@@ -126,7 +126,7 @@ async function renderAd(ad: Ad, hookKey: string, inputDir: string) {
           return { ...it, at, strikeAt: it.strikeAt === undefined ? undefined : W_(it.strikeAt, l) };
         }),
       });
-    else if (o.type === "proof") overlays.push({ kind: "proof", ...base, name: o.name, figure: o.figure, sub: o.sub, toAt: o.revealTo !== undefined ? W_(o.revealTo, label) : start + 0.45 });
+    else if (o.type === "proof") overlays.push({ kind: "proof", ...base, name: o.name, figure: o.figure, sub: o.sub, top: o.top, size: o.size, toAt: o.revealTo !== undefined ? W_(o.revealTo, label) : start + 0.45 });
     else if (o.type === "card") overlays.push({ kind: "card", ...base, title: o.title, lines: o.lines ?? [], stamp: o.stamp, pos: o.pos === "low" ? "low" : "top" });
     else if (o.type === "cta") overlays.push({ kind: "cta", ...base, text: o.text ?? "CLICK BELOW", sub: o.sub, subAt: optA(o.subAt) });
     else if (o.type === "insert") {
@@ -186,7 +186,15 @@ async function renderAd(ad: Ad, hookKey: string, inputDir: string) {
 
   // 6. Inserts' and photos' media.
   for (const o of overlays)
-    if (o.kind === "photo") {
+    if (o.kind === "screen") {
+      for (const it of o.items)
+        if (it.t === "photo") {
+          const src = media(it.src, inputDir, "screen photo");
+          const rel = `assets/media/photo-${createHash("md5").update(src).digest("hex").slice(0, 8)}${extname(src)}`;
+          if (!existsSync(join(work, rel))) symlinkSync(src, join(work, rel));
+          it.src = rel;
+        }
+    } else if (o.kind === "photo") {
       const src = media(o.src, inputDir, "photo");
       const rel = `assets/media/photo-${createHash("md5").update(src).digest("hex").slice(0, 8)}${extname(src)}`;
       if (!existsSync(join(work, rel))) symlinkSync(src, join(work, rel));

@@ -9,6 +9,7 @@ export type Shot = { id: string; src: string; start: number; end: number; mediaI
 export type ScreenItem =
   | { t: "serif" | "big" | "label" | "brand"; text: string; at: number; size?: number; color?: string; strikeAt?: number }
   | { t: "pill"; text: string; at: number; style?: "red" | "white" | "black"; size?: number }
+  | { t: "photo"; src: string; at: number; w?: number; h?: number; tilt?: number } // a student's real photo inside the card (cropped to fill w x h)
   | { t: "window"; title: string; at: number; rows: { k: string; v: string; at: number; avatars?: string[] }[]; stamp?: string; stampAt?: number };
 export type Overlay =
   | { kind: "hook"; start: number; end: number; pill: string; title: string }
@@ -16,7 +17,7 @@ export type Overlay =
   | { kind: "title"; start: number; end: number; kicker?: string; main: string; tail?: string; mainAt: number; tailAt: number; color: string; strikeAt?: number; size?: number; lines?: string[]; linesAt?: number[]; top?: number }
   | { kind: "photo"; start: number; end: number; src: string; w: number; tilt: number; top?: number }
   | { kind: "screen"; start: number; end: number; theme: "light" | "dark"; top: number; items: ScreenItem[] }
-  | { kind: "proof"; start: number; end: number; name: string; figure: string; sub?: string; toAt: number }
+  | { kind: "proof"; start: number; end: number; name: string; figure: string; sub?: string; toAt: number; top?: number; size?: number }
   | { kind: "card"; start: number; end: number; title: string; lines: string[]; stamp?: string; pos: "top" | "low" }
   | { kind: "cta"; start: number; end: number; text: string; sub?: string; subAt?: number }
   | { kind: "insert"; start: number; end: number; src: string; mediaIn: number; audio: boolean; volume: number; layout: "full" | "pip"; isImage: boolean };
@@ -191,12 +192,14 @@ function overlayHtml(id: string, ov: Overlay): string {
     case "proof": {
       const [from, to] = ov.figure.split(/\s*→\s*/);
       const fig = to !== undefined ? `<span>${esc(from)}</span><span id="${id}-to" class="to"><span class="arrow">→</span> ${esc(to)}</span>` : `<span class="to">${esc(ov.figure)}</span>`;
-      return `<div id="${id}-in" class="proof-in"><div class="proof-name"><span class="dot"></span>${esc(ov.name)}${ov.sub ? ` <span class="proof-sub">· ${esc(ov.sub)}</span>` : ""}</div><div class="proof-fig">${fig}</div></div>`;
+      // `top` (px) moves the card down so it can share the top band with a hook title; `size` = figure font size (default 74).
+      return `<div id="${id}-in" class="proof-in"${ov.top !== undefined ? ` style="${topCss(ov.top)}"` : ""}><div class="proof-name"><span class="dot"></span>${esc(ov.name)}${ov.sub ? ` <span class="proof-sub">· ${esc(ov.sub)}</span>` : ""}</div><div class="proof-fig"${ov.size ? ` style="font-size:${ov.size}px"` : ""}>${fig}</div></div>`;
     }
     case "card":
       return `<div id="${id}-in" class="card-in${ov.pos === "low" ? " low" : ""}"><div class="card-title">${esc(ov.title)}</div>${ov.lines.map((l) => `<div class="card-line">${esc(l)}</div>`).join("")}${ov.stamp ? `<div id="${id}-stamp" class="stamp">${esc(ov.stamp)}</div>` : ""}</div>`;
     case "cta":
-      return `<div id="${id}-in" class="cta-in"><div class="cta-box">${esc(ov.text)}<svg viewBox="0 0 40 40" width="46" height="46"><path d="M20 8v22M10 21l10 10 10-10" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>${subPill(ov.sub, `${id}-sub`)}</div>`;
+      // Short subs ("Trained + placed · next 45 days") stay on one line; longer ones wrap to two (Round 1 ads).
+      return `<div id="${id}-in" class="cta-in${ov.sub && plain(ov.sub).length <= 34 ? " one" : ""}"><div class="cta-box">${esc(ov.text)}<svg viewBox="0 0 40 40" width="46" height="46"><path d="M20 8v22M10 21l10 10 10-10" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>${subPill(ov.sub, `${id}-sub`)}</div>`;
     default:
       return "";
   }
@@ -240,6 +243,8 @@ function screenItemHtml(id: string, it: ScreenItem): string {
       return `<div id="${id}" class="s-big c-${it.color ?? "ink"}" style="font-size:${it.size ?? titleSize(it.text, 190)}px"><span>${rich(it.text)}</span>${it.strikeAt !== undefined ? `<i id="${id}-x" class="strike"></i>` : ""}</div>`;
     case "pill":
       return `<div id="${id}" class="s-pill ${it.style ?? "red"}" style="font-size:${it.size ?? 46}px">${rich(it.text)}</div>`;
+    case "photo":
+      return `<div id="${id}" class="s-photo" style="transform: rotate(${it.tilt ?? -3}deg)"><img src="${it.src}" alt="" style="width:${it.w ?? 280}px;height:${it.h ?? 320}px" /></div>`;
     case "window":
       return `<div id="${id}" class="win"><div class="win-bar"><i></i><i></i><i></i><span>${esc(it.title)}</span></div><div class="win-body">${it.rows
         .map(
@@ -257,6 +262,7 @@ function screenTweens(id: string, ov: Extract<Overlay, { kind: "screen" }>): str
     const sel = `#${id}-i${k}`;
     const at = n(Math.max(ov.start, it.at));
     if (it.t === "big") t.push(`tl.fromTo("${sel}", { opacity: 0, x: -90, scale: 1.08, filter: "blur(16px)" }, { opacity: 1, x: 0, scale: 1, filter: "blur(0px)", duration: 0.34, ease: "expo.out" }, ${at});`);
+    else if (it.t === "photo") t.push(`tl.fromTo("${sel}", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.8)" }, ${at});`);
     else if (it.t === "pill") t.push(`tl.fromTo("${sel}", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(2.2)" }, ${at});`);
     else if (it.t === "window") {
       t.push(`tl.fromTo("${sel}", { opacity: 0, y: 80, rotation: -9, scale: 0.92 }, { opacity: 1, y: 0, rotation: -4, scale: 1, duration: 0.4, ease: "expo.out" }, ${at});`);
@@ -325,6 +331,7 @@ const STYLE = `
       .pill.long { font-size: 44px; max-width: 980px; white-space: nowrap; }
       .pill.sub.long { font-size: 44px; white-space: nowrap; max-width: 980px; }
       .cta-in .pill.sub { font-size: 44px; white-space: normal; max-width: 820px; line-height: 1.12; }
+      .cta-in.one .pill.sub { font-size: 40px; white-space: nowrap; max-width: none; }
       .pill.red { background: var(--red); color: #fff; }
       .pill.big { font-size: 64px; font-weight: 900; padding: 20px 34px 18px; }
       .pill.sub { background: #fff; color: var(--ink); font-size: 46px; font-weight: 800; padding: 12px 22px 11px; }
@@ -383,6 +390,7 @@ const STYLE = `
       .s-brand { font-weight: 800; letter-spacing: 0.02em; color: #fff; }
       .c-ink { color: var(--ink); } .c-red { color: var(--red); } .c-green { color: var(--green); } .c-grey { color: #8a8a8a; } .c-white { color: #fff; } .c-greenhi { color: var(--green-hi); }
       .s-pill { font-weight: 800; padding: 14px 28px 13px; border-radius: 12px; text-transform: uppercase; line-height: 1; box-shadow: 0 10px 28px rgba(0,0,0,0.25); }
+      .s-photo img { display: block; object-fit: cover; object-position: 50% 30%; border: 8px solid #fff; border-radius: 22px; box-shadow: 0 16px 44px rgba(0,0,0,0.35); }
       .s-pill.red { background: var(--red); color: #fff; } .s-pill.white { background: #fff; color: var(--red); } .s-pill.black { background: var(--ink); color: #fff; }
       .win { position: relative; width: 920px; background: #171717; border-radius: 26px; box-shadow: 0 30px 80px rgba(0,0,0,0.35); text-align: left; color: #fff; margin-top: 10px; }
       .win-bar { display: flex; align-items: center; gap: 12px; padding: 24px 30px 18px; border-bottom: 2px solid #2a2a2a; }

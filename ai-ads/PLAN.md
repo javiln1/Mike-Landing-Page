@@ -83,6 +83,11 @@ Goal: new ads made as variations of the two winning Round 1 ads, same AI-Mike pi
 - **Spend (Javi, 28 Nov): use up the $4.08 once the scripts are approved: 4 hook swaps + 1 full ad.** The rest waits for Mike's top-up. Kling ai-avatar v2 standard is still $0.0562/s (checked 28 Nov).
 - **Direction change (Javi, 28 Nov): 3–4 new ads with NEW students/themes, built on the winners' DNA, not more versions of the same stories.** Keep the live winners running alongside. The 6 variations in `round2-scripts.md` are shelved as backup. Proposed: Sam (bricklayer) and Kai (customer care) on Sultana DNA, Mike's own "burned by courses" story, James (cold caller) on Zane DNA → `round3-new-stories.md`. **Javi approved these 4 (28 Nov). Sam gets the $4 first;** the other 3 wait for Mike's top-up.
 - **Facts confirmed (Javi, 28 Nov):** all of Mike's open questions (Sam placed + $8k, Kai's name and job, James's numbers, Mike's own story, students OK being named, 45 days) are already confirmed. Scripts in `round3-new-stories.md` are approved as written. Sam build started 28 Nov.
+- **Sam built (28 Nov):** `~/.rsa/ad-renders/r3-sam-final.mp4` (+ `-4x5`, `-sheet.png`), 37.9s, -13.8 LUFS, Kling once, face stable, Astra approved r2. Config `templates/ads/r3-sam.json`; the proof chip gained optional `top`/`size`. fal spent $2.87 (voice $0.09, Kling $2.18, music $0.60), **$1.20 left**. Round 1 music `r-pulse2-0.mp3` was lost and regenerated from the same prompt (10–40s section). Waiting on Javi's review.
+- **Javi's Sam review (28 Nov):** script read is "a lot better". Fixes: (1) no proof chip under the hook title on the opening frames, (2) no two cards back to back: after a card, go back to Mike's face (the "I'm not some special person" quote card is cut). Apply both to Kai, Mike and James too. **Keep the tight head-and-shoulders framing**: it's the look that's been getting sales, and it hides the hands.
+- **Model check (28 Nov, `research-models-2026-11.md`):** nothing clearly beats Kling ai-avatar v2 standard + MiniMax 2.8. The only candidate is HeyGen Avatar 6 Turbo on fal ($0.05/s, native 1080p, released 17 Nov), with no head-to-head against Kling and a risk of looking hyped. An optional A/B costs ~$0.75–2.25 and needs Mike's written OK (HeyGen terms).
+- **New-model testing (Javi, 28 Nov): test newer models once fal is topped up, as a way to find improvements, not because newer means better.** Plan: `model-test-plan.md`. Stage 1 is a blind lab test (15s per model, same still + Sam audio, ~$6 total); stage 2 runs the winner against Kling in Meta on the same script. First test: C1 HeyGen Avatar 6 Turbo ($0.75). Mike's written OK is needed first (HeyGen/ElevenLabs terms).
+- **Sam Meta draft blocked (28 Nov):** the MCP can't read the AI disclosure or Sultana's URL parameters. Waiting on Javi to read both off "2 | Sultana | Teacher". Sam will be "3 | Sam | Bricklayer", PAUSED, enhancements off. Someone left an unpublished creative swap on "4 | Jason | Day off": don't "publish all".
 - Voice clone `Voice0e36c0e41793649005` still works (test 28 Nov: `~/.rsa/ad-renders/voice/r3-voice-test.mp3`), so no reclone needed.
 - **Never group RSA with courses (Javi, 28 Nov):** say "placement is something courses don't do", never "most courses" or "another course".
 - Data sources: live Meta API + Convex `applications` (utm_content = ad ID) joined to GHL calendar events. Birdy has no RSA client; Close MCP is on another org.
@@ -96,7 +101,41 @@ Goal: new ads made as variations of the two winning Round 1 ads, same AI-Mike pi
 - [ ] Upload as drafts in Meta, Javi publishes
 
 ## Blockers
-- fal.ai balance is $4.08 (28 Nov). Mike's card isn't working for the top-up, so production waits on him beyond what $4 covers.
+- **RESOLVED 30 Nov:** fal was topped up. Model tests still wait on Mike's written consent.
+- **Kai, Mike, James built (30 Nov):** `~/.rsa/ad-renders/r3-{kai,mike,james}-final.mp4` (+ `-4x5`, `-sheet.png`), 32.7s / 41.7s / 42.7s, -13.7 to -14.0 LUFS. Kling ran once each and the faces held. Configs `templates/ads/r3-{kai,mike,james}.json`. Javi's Sam rules applied: no frame-1 chips, a face between every pair of cards, Sam's framing. Mike: "all my savings" and "not a course / a placement" became titles over his face, and Zane's thumbnail was dropped (no student photos). Astra r2: approved with notes (minor: short card openers, some 0.15–0.28s caption flashes on fast speech, same as Sam). fal spent $7.01; balance $44.19.
+- **Javi's review (30 Nov):**
+  - **Kai:** perfect.
+  - **Mike:** fix the garbled "other way around" line (make it fluid, no breath pause), add Zane's photo, and simplify the green "coachable? PLACED" graphic.
+  - **James:** fix the "$6,700" stutter and the mouth glitch on "one to two thousand", give "dialling all day." a finished tone before "Third", add James's photo, and the same graphic fix as Mike.
+  - **All four:** the CTA "TRAINED + PLACED · NEXT 45 DAYS" goes on one line.
+  - **Standing pacing rule:** fluid within a sentence, clear closure between numbered points.
+  - **Photos are back in (Javi):** inside existing cards only. Mike had removed student photos on 3 Nov.
+  - **Fixes done (30 Nov):** Mike and James each got a new voice and one Kling take, plus the photos and the plain "COACHABLE? / YOU GET PLACED." title. The CTA is on one line in all four. Old finals are in `~/.rsa/ad-renders/.backup-r3-v1/`. Astra approved; the audio was checked by machine only. fal spent $4.97, $39.22 left. Javi: "these ads are perfect", but Zane's photo looked scary, so a fix worker is swapping in a frame from his video.
+- **Meta (30 Nov):**
+  - Javi says the AI disclosure is sorted. Copy the URL parameters from the live ads.
+  - An upload worker is creating "5 | Sam", "6 | Kai", "7 | Mike", "8 | James" PAUSED in ad set 120253611975220134.
+  - Live, last 14 days: Sultana £1,165, 96 leads, £12.14 CPL (CTR falling). Zane £594, 52 leads, £11.42. Jason £5.66, 0 leads.
+  - Recommendation: keep Zane + Sultana on, turn Jason off.
+  - **Uploaded (30 Nov) as unpublished PAUSED drafts:** the account is in draft mode, so Javi publishes them.
+    - Sam 120253928711640134, Kai 120253928714520134, Mike 120253928715690134, James 120253928715740134.
+    - URL params, rebuilt from Convex leads: `utm_medium=paid&utm_source={{site_source_name}}&utm_id={{campaign.id}}&utm_content={{ad.id}}&utm_term={{adset.id}}&utm_campaign={{campaign.id}}`.
+    - Enhancements are off. AI disclosure left unset (Javi: sorted). 9:16 only, like Sultana.
+    - Jason's stray draft is still in the campaign: publish only the 4.
+  - **Published 30 Nov (Javi asked):** only the 4 new ads, kept PAUSED. They're in Meta review ("in process"). Jason's stray draft wasn't published.
+  - On/off proposal for Javi: on = Zane, Sultana, Sam, Kai, Mike, James; off = Jason.
+  - **Applied 30 Nov (Javi: yes):** Jason paused. Sam, Kai, Mike and James set ACTIVE; they deliver once Meta's review passes. Zane and Sultana unchanged.
+  - **Next:** a day 3–4 check (about 3–4 Dec). If any new ad has spent under about £20, move the new ones to a test ad set. Judge on cost per $500+ lead and booked calls.
+- **Fix round done (30 Nov):**
+  - **Mike:** re-voiced the line as "Now I do it the other way around, and I build relationships with the companies first." (one segment, max pause 0.1s; the old line had a 0.53s breath gap).
+  - **James:** re-voiced the 1-2K/$6,700 line (the old one was squeezed to 0.08s pauses and rushed "$6,700"; now 0.15s) and "Second… instead of dialling all day." (now ends on a full stop). Gaps between the numbered points are now 0.35 / 0.45 / 0.35s.
+  - **Kling:** one new full take each, in `~/.rsa/ad-renders/r3-{mike,james}-fix1-kling/`. The rest of the audio reuses the old segments byte for byte. Faces checked at 2 fps and at 10 fps on the changed spots.
+  - **Photos:** `~/.rsa/ad-media/proof/zane-face.jpg` (thumbnail crop, no text) and `james-face.jpg` (YouTube 2:08). They sit inside the existing stat cards through the new screen item `{ "t": "photo" }`.
+  - **Coachable graphic:** now a plain white title "COACHABLE? / YOU GET PLACED." on Mike and James. Kai and Sam are unchanged.
+  - **CTA:** subs of 34 characters or fewer stay on one line in `html.ts`. Round 1's longer subs still wrap.
+  - **Kai and Sam:** re-rendered for the CTA only.
+  - **Backups:** old finals are in `~/.rsa/ad-renders/.backup-r3-v1/`.
+  - **fal:** spent $4.97, $39.22 left.
+  - **Review:** Astra r1 approved with notes. Its one note: nobody has listened by ear yet, since the audio was checked with Whisper, pause and pitch measurements. Not committed. Waiting on Javi's review.
 
 ## Open
 - Lead quality isn't tracked: `qualified` is hardcoded in `convex/http.ts:280`, and shows and closes are never marked in GHL.

@@ -1,0 +1,173 @@
+{
+  "slug": "r3-james-final",
+  "title": "Mike R3 · James (setter / cold caller, 4 reasons) · Kling avatar",
+  "standIn": null,
+  "hook": "A",
+  "hooks": {
+    "A": {
+      "spoken": "If you're a setter or a cold caller, here's four reasons to move into closing.",
+      "pill": null,
+      "title": null
+    }
+  },
+  "body": [
+    "My student James was a setter on one to two thousand a month, and about two months into closing, he made six thousand seven hundred dollars in a month.",
+    "First, you stop cold calling, because the people you speak to have booked the call.",
+    "Second, James takes three or four calls a day instead of dialling all day.",
+    "Third, you close the deal, so you're paid on the sale, not for booking it.",
+    "And the fourth one, the big one, is placement.",
+    "If you can handle cold calls, your skills aren't the problem, access to the roles is.",
+    "So if you're coachable, I'll place you with companies I already work with, and if a role doesn't work out, I'll put you in the next one.",
+    "Click the link below to get trained and placed in a remote sales job in the next forty-five days."
+  ],
+  "voice": {
+    "audio": "~/.rsa/ad-renders/r3-james-fix1-kling/voice.wav",
+    "words": "~/.rsa/ad-renders/r3-james-fix1-kling/voice-words.json"
+  },
+  "music": {
+    "path": "~/.rsa/ad-renders/music-test/r-pulse2-steady.wav",
+    "underVoice": 18,
+    "fadeOut": 1.5
+  },
+  "sfx": false,
+  "clips": {
+    "mike": {
+      "path": "~/.rsa/ad-renders/r3-james-fix1-kling/r3-james-1080-grain.mp4",
+      "sync": true
+    }
+  },
+  "shots": [
+    { "at": 0, "clip": "mike", "zoom": 1.0, "zoomTo": 1.06, "focusY": 45 },
+    { "at": "and about two+0.3", "clip": "mike", "zoom": 1.12, "zoomTo": 1.07, "focusY": 45 },
+    { "at": "First,-0.2", "clip": "mike", "zoom": 1.0, "zoomTo": 1.06, "focusY": 45 },
+    { "at": "Third,-0.05", "clip": "mike", "zoom": 1.12, "zoomTo": 1.08, "focusY": 45 },
+    { "at": "And the fourth-0.05", "clip": "mike", "zoom": 1.0, "zoomTo": 1.1, "focusY": 45 },
+    { "at": "So if you're-0.05", "clip": "mike", "zoom": 1.16, "zoomTo": 1.11, "focusY": 45 },
+    { "at": "in a remote", "clip": "mike", "zoom": 1.0, "zoomTo": 1.05, "focusY": 45 }
+  ],
+  "captions": {
+    "maxWords": 3,
+    "maxChars": 18,
+    "emphasis": ["45"],
+    "replace": [["1,000 to 2,000|one to two thousand", "1-2K"], ["dialing", "dialling"], ["work out", "work out"], ["next one", "next one"]]
+  },
+  "overlays": [
+    {
+      "type": "title",
+      "from": 0,
+      "to": "My student-0.06",
+      "lines": ["Setters + cold callers:", "~4 reasons~ to move", "into closing"],
+      "linesAt": [0, 0, 0],
+      "size": 70
+    },
+    {
+      "type": "label",
+      "from": "My student",
+      "to": "and about two-0.06",
+      "text": "James · Setter",
+      "sub": "1-2K a month",
+      "subAt": "1,000 to|one to two",
+      "tilt": -2
+    },
+    {
+      "type": "screen",
+      "theme": "light",
+      "from": "and about two-0.06",
+      "to": "First,-0.06",
+      "top": 300,
+      "items": [
+        { "t": "photo", "src": "~/.rsa/ad-media/proof/james-face.jpg", "w": 320, "h": 400 },
+        { "t": "label", "text": "~2 months into closing", "color": "grey", "size": 50 },
+        { "t": "serif", "text": "he made", "at": "he made", "size": 84 },
+        { "t": "big", "text": "$6,700", "at": "6,700|six thousand", "size": 250, "color": "green" },
+        { "t": "serif", "text": "in a month", "at": "6,700|six thousand", "size": 84 }
+      ]
+    },
+    {
+      "type": "title",
+      "from": "First,",
+      "to": "Second,-0.06",
+      "main": "1 · No cold calling",
+      "mainAt": "First,"
+    },
+    {
+      "type": "title",
+      "from": "Second,",
+      "to": "Third,-0.06",
+      "main": "2 · 3-4 calls a day",
+      "mainAt": "Second,"
+    },
+    {
+      "type": "title",
+      "from": "Third,",
+      "to": "And the fourth-0.06",
+      "main": "3 · Paid on the sale",
+      "mainAt": "Third,",
+      "color": "green"
+    },
+    {
+      "type": "title",
+      "from": "And the fourth",
+      "to": "If you can-0.06",
+      "kicker": "the big one",
+      "main": "4 · Placement",
+      "mainAt": "placement",
+      "color": "green"
+    },
+    {
+      "type": "title",
+      "from": "your skills",
+      "to": "So if you're-0.06",
+      "kicker": "your skills aren't the problem.",
+      "main": "Access is.",
+      "mainAt": "access",
+      "color": "red"
+    },
+    {
+      "type": "title",
+      "from": "So if you're",
+      "to": "and if a role-0.06",
+      "lines": ["Coachable?", "You get placed."],
+      "linesAt": ["So if you're", "I'll place"],
+      "size": 92
+    },
+    {
+      "type": "label",
+      "from": "and if a role",
+      "to": "Click the link-0.06",
+      "text": "Role doesn't work out?",
+      "sub": "*Next one.*",
+      "subAt": "work out",
+      "tilt": -2
+    },
+    {
+      "type": "cta",
+      "from": "Click the link",
+      "to": "end+1.0",
+      "text": "Click below",
+      "sub": "Trained + placed · next *45 days*",
+      "subAt": "sales job-0.04"
+    },
+    {
+      "type": "screen",
+      "theme": "dark",
+      "from": "get trained-0.04",
+      "to": "sales job-0.04",
+      "top": 600,
+      "items": [
+        { "t": "brand", "text": "Remote Sales Academy", "size": 46 },
+        { "t": "pill", "text": "Trained", "style": "red", "at": "get trained", "size": 72 },
+        { "t": "pill", "text": "+ Placed", "style": "white", "at": "and placed in", "size": 72 }
+      ]
+    }
+  ],
+  "endCard": null,
+  "tail": 0.2,
+  "formats": ["9x16", "4x5"],
+  "audioFx": {
+    "highpass": 80,
+    "roomTone": -41,
+    "lufs": -15
+  },
+  "speed": 1.04348
+}
